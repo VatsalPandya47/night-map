@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vatsal Pandya</title>
-  <meta name="description" content="Vatsal Pandya, founder and CEO of tasksmind. Mumbai, then Lincoln, now San Francisco.">
+  <meta name="description" content="Vatsal Pandya. Mumbai, then Lincoln, now San Francisco.">
   <meta name="author" content="Vatsal Pandya">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <noscript>
     <style>
@@ -20,358 +20,126 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="stars" aria-hidden="true"></div>
 
   <div class="cover" id="cover">
-    <div>
-      <p class="cover-kicker">A personal map</p>
-      <div class="fold" id="fold">
-        <button class="fold-panel" type="button" data-open-place="mumbai">
-          <span>Mumbai</span>
-          <small>where I started</small>
-          <svg viewBox="0 0 160 70" aria-hidden="true"><path d="M8 52c18-4 22-28 40-30 16-2 22 16 38 12 16-4 24-22 48-18" fill="none" stroke="#A37E73" stroke-width="2.4"/><path d="M18 58c20 6 48 4 70-2 18-4 36 2 54-4" fill="none" stroke="#A37E73" stroke-width="1.4" stroke-dasharray="3 4"/><circle cx="48" cy="22" r="4" fill="currentColor"/><path d="M118 18l6 10h-12z" fill="#A37E73"/></svg>
-        </button>
-        <button class="fold-panel" type="button" data-open-place="lincoln">
-          <span>Lincoln</span>
-          <small>where it started at 2 AM</small>
-          <svg viewBox="0 0 160 70" aria-hidden="true"><path d="M8 50h144" stroke="#A37E73" stroke-width="2"/><path d="M28 50V28h18v22M62 50V18h22v32M104 50V32h20v18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="132" cy="22" r="7" fill="none" stroke="#A37E73" stroke-width="2"/><path d="M132 16v6l4 2" fill="none" stroke="#A37E73" stroke-width="1.6"/></svg>
-        </button>
-        <button class="fold-panel" type="button" data-open-place="sf">
-          <span>San Francisco</span>
-          <small>where I build now</small>
-          <svg viewBox="0 0 160 70" aria-hidden="true"><path d="M6 48c14-16 22-16 32 0s20 14 32-4 22-14 34 4 18 8 28-4" fill="none" stroke="#A37E73" stroke-width="2.4"/><path d="M86 48V16" stroke="currentColor" stroke-width="2.2"/><path d="M70 28h32" stroke="currentColor" stroke-width="2"/><path d="M74 28c0-10 20-10 20 0" fill="none" stroke="#A37E73" stroke-width="2"/></svg>
-        </button>
-      </div>
-      <h1>Vatsal Pandya</h1>
-      <p class="lead">Founder and CEO of tasksmind. Open the map, or click a city.</p>
-      <button class="open-btn" id="open-map" type="button">Open the map</button>
-      <p class="cover-note">San Francisco, <button class="clock-btn" type="button" data-clock>time</button></p>
-    </div>
+    <p class="cover-name">vatsal</p>
+    <button class="atlas" id="open-map" type="button" aria-label="Open the map">
+      <span class="panel">
+        <img src="images/mumbai-night.jpg" alt="">
+        <em>Mumbai</em>
+      </span>
+      <span class="panel">
+        <img src="images/lincoln-kiewit.jpg" alt="">
+        <em>Lincoln</em>
+      </span>
+      <span class="panel">
+        <img src="images/sf-bridge.jpg" alt="">
+        <em>San Francisco</em>
+      </span>
+    </button>
+    <button class="open-me" id="open-me" type="button">open me</button>
+    <p class="cover-foot">Mumbai, Lincoln, San Francisco</p>
   </div>
 
   <div class="site" id="site" hidden>
     <header class="top">
-      <div class="top-inner">
-        <a class="mark" href="#main">vatsal</a>
-        <button class="clock-btn" type="button" data-clock aria-label="San Francisco time. Click for the 2 AM note.">time</button>
-        <button class="night-btn" id="night-btn" type="button" aria-pressed="false">2 AM</button>
-        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-        <nav class="nav" id="nav" aria-label="Primary">
-          <a href="#road">The road</a>
-          <a href="#now">Now</a>
-          <a href="#notes">Notes</a>
-          <a href="#off">Off the clock</a>
-          <a href="#hello">Say hi</a>
-        </nav>
-      </div>
+      <a class="mark" href="#main">vatsal</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#road">The road</a>
+        <a href="#life">Life</a>
+        <a href="#hello">Say hi</a>
+      </nav>
+      <p class="clock"><span data-clock>time</span></p>
     </header>
 
-    <main id="main" class="wrap" tabindex="-1">
-      <section class="hero" aria-labelledby="hero-title">
+    <main id="main" tabindex="-1">
+      <section class="intro" aria-labelledby="hello-title">
+        <img class="face" src="images/hero.jpg" alt="Vatsal Pandya on the coast" width="1050" height="1400">
         <div>
-          <p class="hello"><img class="face" src="images/portrait.jpg" alt="Vatsal Pandya" width="400" height="400"> Hi. I'm Vatsal.</p>
-          <p class="eyebrow">San Francisco, by way of Mumbai and Lincoln</p>
-          <h2 id="hero-title">I build tasksmind.</h2>
-          <p>tasksmind is the customer reliability platform for production bugs. The line I keep coming back to is simple: the bug isn't fixed until the customer who reported it hears back.</p>
-          <p>I grew up in Mumbai. I went to college in Lincoln, Nebraska. I live in San Francisco now. This page is the longer version of that road.</p>
-          <p class="hint" id="late-note" hidden>It's late in San Francisco. tasksmind started at 2 AM.</p>
-          <p class="hint">Click the cities, the clock, and the small things. Some of them answer back.</p>
-          <div class="hero-actions">
-            <a class="btn primary" href="https://calendly.com/vatsalpandya-tasksmind/30min">Book 30 minutes</a>
-            <a class="btn" href="mailto:vatsalpandya@tasksmind.com">Email me</a>
-          </div>
+          <p class="kicker">San Francisco</p>
+          <h1 id="hello-title">Hi. I'm Vatsal.</h1>
+          <p>I grew up in Mumbai. I went to college in Lincoln, Nebraska. I live in San Francisco now.</p>
+          <p>This page is the longer version. The cities, the people at home, and the small things I keep close.</p>
         </div>
-        <figure class="portrait">
-          <img src="images/hero.jpg" alt="Vatsal Pandya on the coast" width="1050" height="1400">
-          <figcaption>San Francisco</figcaption>
-        </figure>
       </section>
 
       <section id="road" aria-labelledby="road-title">
         <div class="section-head">
-          <h3 id="road-title">The road</h3>
-          <p>Three cities. Click one. The dotted line answers if you click it three times.</p>
+          <h2 id="road-title">The road</h2>
+          <p>Three cities. Choose one.</p>
         </div>
-        <div class="route">
-          <button class="city" type="button" data-place="mumbai" aria-pressed="false">
-            <span class="num">01</span>
-            <strong>Mumbai</strong>
-            <em>St. Xavier's, and a decision in 8th grade</em>
-          </button>
-          <button class="city" type="button" data-place="lincoln" aria-pressed="false">
-            <span class="num">02</span>
-            <strong>Lincoln</strong>
-            <em>College, a night job, and a Google Doc</em>
-          </button>
-          <button class="city" type="button" data-place="sf" aria-pressed="true">
-            <span class="num">03</span>
-            <strong>San Francisco</strong>
-            <em>About 1,600 miles west, May 2026</em>
-          </button>
+        <div class="cities" role="tablist" aria-label="Cities">
+          <button class="city" type="button" role="tab" data-place="mumbai" aria-selected="false">Mumbai</button>
+          <button class="city" type="button" role="tab" data-place="lincoln" aria-selected="false">Lincoln</button>
+          <button class="city" type="button" role="tab" data-place="sf" aria-selected="true">San Francisco</button>
         </div>
-        <button class="hint" id="route-line" type="button" style="background:none;border:0;padding:10px 0 0;color:inherit;">mumbai to lincoln to san francisco</button>
         <article class="story" id="story" aria-live="polite"></article>
-        <div class="gallery" id="place-gallery" aria-label="Photos from this city"></div>
-        <p class="hint">Photos from LinkedIn and X, including the trip home, Lincoln, and the drive west. Click one to open it.</p>
-        <p class="hint">I applied for an Apple internship. Apple replied 7 to 8 months later, when I was already building tasksmind. A cofounder left for a 9-to-5 when the company had zero customers and zero revenue. I started over, and Forum Ventures backed me anyway.</p>
+        <div class="gallery" id="place-gallery"></div>
       </section>
 
-      <section id="now" aria-labelledby="now-title">
+      <section id="life" aria-labelledby="life-title">
         <div class="section-head">
-          <h3 id="now-title">Now</h3>
-          <p>Fix the bug. Keep the customer.</p>
+          <h2 id="life-title">Life</h2>
+          <p>What does not fit on a resume.</p>
         </div>
-        <figure class="brand-strip">
-          <img src="images/banner.jpg" alt="tasksmind banner: It sees the real thing inside the noise." width="800" height="199">
-        </figure>
-        <p class="banner-hint">Swipe sideways to see the full banner.</p>
-        <div class="gallery now-photos">
-          <figure>
-            <button class="photo-open" type="button" data-full="images/team.jpg" data-cap="The tasksmind team, in the company hoodies.">
-              <img src="images/team.jpg" alt="The tasksmind team wearing company hoodies" loading="lazy" width="1280" height="1707">
-            </button>
-            <figcaption>The team</figcaption>
-          </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/work-desk.jpg" data-cap="At the desk, in a tasksmind hoodie.">
-              <img src="images/work-desk.jpg" alt="Vatsal at his desk in a tasksmind hoodie" loading="lazy" width="1050" height="1400">
-            </button>
-            <figcaption>At the desk</figcaption>
-          </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/work-shirt.jpg" data-cap="The first tasksmind hoodie sample, made in Mumbai.">
-              <img src="images/work-shirt.jpg" alt="Vatsal holding up the first tasksmind hoodie sample" loading="lazy" width="1050" height="1400">
-            </button>
-            <figcaption>The first hoodie sample</figcaption>
-          </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/sf-visit.jpg" data-cap="At the smol machines office, dropping off tasksmind merch.">
-              <img src="images/sf-visit.jpg" alt="Vatsal at the smol machines office with a tasksmind hoodie" loading="lazy" width="1050" height="1400">
-            </button>
-            <figcaption>smol machines</figcaption>
-          </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/visit-brief.jpg" data-cap="At the Brief office.">
-              <img src="images/visit-brief.jpg" alt="The tasksmind team at the Brief office" loading="lazy" width="1399" height="1866">
-            </button>
-            <figcaption>Brief</figcaption>
-          </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/visit-moda.jpg" data-cap="At the Moda office, with tasksmind hoodies.">
-              <img src="images/visit-moda.jpg" alt="A customer visit at the Moda office" loading="lazy" width="1399" height="1866">
-            </button>
-            <figcaption>Moda</figcaption>
-          </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/visit-hyperspell.jpg" data-cap="At the Hyperspell office.">
-              <img src="images/visit-hyperspell.jpg" alt="Vatsal with the Hyperspell team" loading="lazy" width="1399" height="1866">
-            </button>
-            <figcaption>Hyperspell</figcaption>
-          </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/visit-prompting.jpg" data-cap="At The Prompting Company, with tasksmind hoodies.">
-              <img src="images/visit-prompting.jpg" alt="The tasksmind team at The Prompting Company with hoodies" loading="lazy" width="1399" height="1866">
-            </button>
-            <figcaption>The Prompting Company</figcaption>
-          </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/visit-dench.jpg" data-cap="At Dench, with a tasksmind hoodie.">
-              <img src="images/visit-dench.jpg" alt="A customer visit at Dench with a tasksmind hoodie" loading="lazy" width="1400" height="1050">
-            </button>
-            <figcaption>Dench</figcaption>
-          </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/visit-growthos.jpg" data-cap="A customer onboarding in San Francisco.">
-              <img src="images/visit-growthos.jpg" alt="Vatsal with a customer after an onboarding visit" loading="lazy" width="1280" height="1707">
-            </button>
-            <figcaption>Onboarding in person</figcaption>
-          </figure>
-        </div>
-        <div class="now-grid">
-          <article class="card">
-            <p class="brand"><img class="owl" src="images/owl.jpg" alt="" width="36" height="36"> tasksmind</p>
-            <p class="tagline">The customer reliability platform for production bugs.</p>
-            <p>It starts from a customer-reported production bug, from Slack, support tools, Sentry, Linear, or Jira. It investigates across logs, traces, deploys, and source code, identifies the root cause, runs tests, and opens a pull request for a human engineer to approve. It never auto-merges. The customer is notified only after the fix is confirmed deployed.</p>
-            <p><a href="https://tasksmind.com">tasksmind.com</a></p>
-            <div class="chips" aria-label="Integrations">
-              <button class="chip" type="button" data-chip="Slack" aria-pressed="false">Slack</button>
-              <button class="chip" type="button" data-chip="GitHub" aria-pressed="false">GitHub</button>
-              <button class="chip" type="button" data-chip="Sentry" aria-pressed="false">Sentry</button>
-              <button class="chip" type="button" data-chip="Jira" aria-pressed="false">Jira</button>
-              <button class="chip" type="button" data-chip="Linear" aria-pressed="false">Linear</button>
-              <button class="chip" type="button" data-chip="Vercel" aria-pressed="false">Vercel</button>
-              <button class="chip" type="button" data-chip="PagerDuty" aria-pressed="false">PagerDuty</button>
-              <button class="chip" type="button" data-chip="Datadog" aria-pressed="false">Datadog</button>
-              <button class="chip" type="button" data-chip="MCP" aria-pressed="false">Claude Code MCP</button>
-            </div>
-            <p class="chip-note" id="chip-note">Click a tool to see where it sits in the loop.</p>
-            <div class="people" aria-label="Cofounders">
-              <span class="person">Kashish Syed</span>
-              <span class="person">Chiradeep Debnath</span>
-              <span class="person">Thang Do</span>
-            </div>
-            <p class="hint">The four of us met at the University of Nebraska-Lincoln. All four of us are immigrant founders.</p>
-          </article>
-          <article class="card">
-            <p class="eyebrow">How a bug moves</p>
-            <div class="loop">
-              <button type="button">
-                <span class="step">01</span>
-                <span>A customer reports a production bug.<small>Slack, support tools, Sentry, Linear, or Jira.</small></span>
-              </button>
-              <button type="button">
-                <span class="step">02</span>
-                <span>The investigation starts.<small>Logs, traces, deploys, and source code.</small></span>
-              </button>
-              <button type="button">
-                <span class="step">03</span>
-                <span>Root cause, then tests.<small>A pull request opens for a human engineer.</small></span>
-              </button>
-              <button type="button">
-                <span class="step">04</span>
-                <span>A person approves.<small>Nothing auto-merges.</small></span>
-              </button>
-              <button type="button">
-                <span class="step">05</span>
-                <span>The customer hears back.<small>Only after the fix is confirmed deployed.</small></span>
-              </button>
-            </div>
-          </article>
-        </div>
-        <div class="card" style="margin-top:14px;">
-          <p class="eyebrow">Public notes</p>
-          <div class="facts">
-            <div class="fact"><b>July 21, 2026</b><span>Launched to design partners.</span></div>
-            <div class="fact"><b>$500K+ ARR</b><span>Crossed in November 2026.</span></div>
-            <div class="fact"><b>$598K ARR</b><span>Announced publicly on December 2, 2026. +123% month over month in November.</span></div>
-            <div class="fact"><b>16 teams</b><span>Paying teams, with zero churn.</span></div>
-          </div>
-          <p>Backed by Forum Ventures and Right Side Capital. Accepted into NVIDIA Inception and Anthropic's Claude for Startups.</p>
-          <p>tasksmind has completed a SOC 2 Type II audit.</p>
-        </div>
-      </section>
-
-      <section id="notes" aria-labelledby="notes-title">
-        <div class="section-head">
-          <h3 id="notes-title">Notes</h3>
-          <p>Things I believe about the work. Click one to open it.</p>
-        </div>
-        <div class="beliefs" id="beliefs"></div>
-      </section>
-
-      <section id="off" aria-labelledby="off-title">
-        <div class="section-head">
-          <h3 id="off-title">Off the clock</h3>
-          <p>The parts that do not fit on a company page.</p>
-        </div>
-        <div class="gallery off-photos">
+        <div class="life-grid">
           <figure>
             <button class="photo-open" type="button" data-full="images/off-baxate.jpg" data-cap="Baxate, at home.">
-              <img src="images/off-baxate.jpg" alt="Vatsal with his cat Baxate" loading="lazy" width="1399" height="1866">
+              <img src="images/off-baxate.jpg" alt="Vatsal with his cat Baxate" width="1399" height="1866">
             </button>
             <figcaption>Baxate</figcaption>
           </figure>
           <figure>
             <button class="photo-open" type="button" data-full="images/off-baxate-car.jpg" data-cap="Baxate, riding shotgun.">
-              <img src="images/off-baxate-car.jpg" alt="Baxate sitting in the passenger seat of a car" loading="lazy" width="1399" height="1866">
+              <img src="images/off-baxate-car.jpg" alt="Baxate in the passenger seat" width="1399" height="1866" loading="lazy">
             </button>
             <figcaption>Riding shotgun</figcaption>
           </figure>
           <figure>
-            <button class="photo-open" type="button" data-full="images/off-gym.jpg" data-cap="At the gym.">
-              <img src="images/off-gym.jpg" alt="Vatsal taking a photo in a gym" loading="lazy" width="1399" height="1866">
-            </button>
-            <figcaption>The gym</figcaption>
-          </figure>
-          <figure>
             <button class="photo-open" type="button" data-full="images/off-costco.jpg" data-cap="Sourdough at Costco.">
-              <img src="images/off-costco.jpg" alt="Vatsal holding a loaf of sourdough at Costco" loading="lazy" width="1050" height="1400">
+              <img src="images/off-costco.jpg" alt="Vatsal holding sourdough at Costco" width="1050" height="1400" loading="lazy">
             </button>
             <figcaption>Sourdough</figcaption>
           </figure>
           <figure>
+            <button class="photo-open" type="button" data-full="images/off-gym.jpg" data-cap="At the gym.">
+              <img src="images/off-gym.jpg" alt="Vatsal at the gym" width="1399" height="1866" loading="lazy">
+            </button>
+            <figcaption>The gym</figcaption>
+          </figure>
+          <figure>
             <button class="photo-open" type="button" data-full="images/off-dinner.jpg" data-cap="Christmas dinner at Kailash Parbat in Santa Clara.">
-              <img src="images/off-dinner.jpg" alt="Christmas dinner at Kailash Parbat in Santa Clara" loading="lazy" width="1050" height="1400">
+              <img src="images/off-dinner.jpg" alt="Christmas dinner in Santa Clara" width="1050" height="1400" loading="lazy">
             </button>
             <figcaption>Christmas dinner</figcaption>
           </figure>
           <figure>
             <button class="photo-open" type="button" data-full="images/off-tree.jpg" data-cap="Last Christmas, at a residency hacker house.">
-              <img src="images/off-tree.jpg" alt="A lit Christmas tree in a living room" loading="lazy" width="1050" height="1365">
+              <img src="images/off-tree.jpg" alt="A lit Christmas tree" width="1050" height="1365" loading="lazy">
             </button>
             <figcaption>Last Christmas</figcaption>
           </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/off-christmas.jpg" data-cap="This Christmas, at home.">
-              <img src="images/off-christmas.jpg" alt="A Christmas tree in a living room" loading="lazy" width="1050" height="673">
-            </button>
-            <figcaption>This Christmas</figcaption>
-          </figure>
-          <figure>
-            <button class="photo-open" type="button" data-full="images/sf-rain.jpg" data-cap="Driving in San Francisco rain, back from Mumbai.">
-              <img src="images/sf-rain.jpg" alt="View from the driver seat in San Francisco rain" loading="lazy" width="1050" height="1400">
-            </button>
-            <figcaption>Driving</figcaption>
-          </figure>
         </div>
-        <div class="shelf">
-          <button class="keepsake" type="button" data-keep="baxate">
-            <span class="label">At home</span>
-            <strong>Baxate</strong>
-            <p>My cat. Click if you want him acknowledged.</p>
-          </button>
-          <button class="keepsake" type="button" data-keep="paneer">
-            <span class="label">Food</span>
-            <strong>Paneer</strong>
-            <p>Vegetarian. Paneer is the favorite.</p>
-          </button>
-          <button class="keepsake" type="button" data-keep="cs">
-            <span class="label">Mumbai</span>
-            <strong>CS:GO</strong>
-            <p>5 LAN tournaments.</p>
-          </button>
-          <button class="keepsake" type="button" data-keep="messi">
-            <span class="label">Football</span>
-            <strong>Messi</strong>
-            <p>And Argentina.</p>
-          </button>
-          <button class="keepsake" type="button" data-keep="drive">
-            <span class="label">Elsewhere</span>
-            <strong>Roads and books</strong>
-            <p>Driving, gym, travel. Reading came later.</p>
-          </button>
-          <button class="keepsake" type="button" data-keep="home">
-            <span class="label">October 2026</span>
-            <strong>Home</strong>
-            <p>First trip back to Mumbai in four years.</p>
-          </button>
-        </div>
+        <ul class="keeps">
+          <li><button type="button" data-keep="baxate"><strong>Baxate</strong><span>My cat.</span></button></li>
+          <li><button type="button" data-keep="paneer"><strong>Paneer</strong><span>Vegetarian. This is the favorite.</span></button></li>
+          <li><button type="button" data-keep="cs"><strong>CS:GO</strong><span>5 LAN tournaments in Mumbai.</span></button></li>
+          <li><button type="button" data-keep="messi"><strong>Messi</strong><span>And Argentina.</span></button></li>
+          <li><button type="button" data-keep="drive"><strong>Roads</strong><span>Driving, the gym, and travel. Reading came later.</span></button></li>
+          <li><button type="button" data-keep="home"><strong>Home</strong><span>October 2026. First trip back in four years.</span></button></li>
+        </ul>
       </section>
 
-      <section id="fill" aria-labelledby="fill-title">
-        <div class="section-head">
-          <h3 id="fill-title">Still open</h3>
-          <p>One link is still blank.</p>
-        </div>
-        <div class="missing">
-          <div class="slot"><b>GitHub</b><span>Add the profile URL. The link is still a placeholder.</span></div>
-        </div>
-        <p class="hint">B.S. in Data Science, with a minor in Computer Science, from the University of Nebraska-Lincoln. Born November 10, 2003. 23, and building from San Francisco.</p>
-      </section>
-
-      <footer class="site-foot" id="hello">
-        <h3>Say hi</h3>
-        <p>If you want to talk about a customer bug, a product, or the road from Lincoln to here, write or grab a time.</p>
+      <footer id="hello">
+        <h2>Say hi</h2>
+        <p>If you want to talk, write or find me here.</p>
         <div class="links">
-          <a href="mailto:vatsalpandya@tasksmind.com">vatsalpandya@tasksmind.com</a>
-          <a href="https://calendly.com/vatsalpandya-tasksmind/30min">Calendly</a>
-          <a href="https://x.com/Vatsalpandya333">X @Vatsalpandya333</a>
-          <a href="https://x.com/TasksMind">X @TasksMind</a>
-          <a href="https://www.linkedin.com/in/vatsaljanakpandya/">LinkedIn, 17,300+ connections</a>
-          <a href="https://tasksmind.com">tasksmind.com</a>
+          <a href="mailto:vatsalpandya@tasksmind.com">Email</a>
+          <a href="https://x.com/Vatsalpandya333">X</a>
+          <a href="https://www.linkedin.com/in/vatsaljanakpandya/">LinkedIn</a>
+          <a href="https://github.com/VatsalPandya47">GitHub</a>
         </div>
-        <p class="fine">Vatsal Pandya. San Francisco. Originally Mumbai, previously Lincoln.</p>
+        <p class="fine">Vatsal Pandya. Born November 10, 2003. San Francisco, originally Mumbai.</p>
       </footer>
     </main>
   </div>

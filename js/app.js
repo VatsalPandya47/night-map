@@ -9,7 +9,7 @@ const places = {
     photos: [
       ["images/mumbai-roofs.jpg", "Mumbai, from above the rooftops."],
       ["images/mumbai-night.jpg", "The Mumbai skyline at night."],
-      ["images/mumbai-flight.jpg", "At SFO, flying home to surprise my parents.", "center 18%"],
+      ["images/mumbai-flight.jpg", "At SFO, flying home to surprise my parents."],
       ["images/mumbai-airport.jpg", "Landing back in Mumbai."],
       ["images/mumbai-airport-hello.jpg", "Coming home."],
       ["images/mumbai-home.jpg", "Home in Mumbai."],
@@ -24,68 +24,43 @@ const places = {
     title: "Lincoln",
     body: [
       "In 2022 I left India at 18 on a student visa and a scholarship to attend the University of Nebraska-Lincoln. I was the first in my family to leave India for college.",
-      "Freshman year I failed classes and was put on academic probation. I turned it around. From freshman through junior year I worked at Chick-fil-A in Lincoln to pay bills, and I landed 5 internships before graduating. My parents watched the US graduation live from India.",
-      "During a 2024 internship at Ameritas, and while building full-stack products at Opendorse, I kept seeing senior engineers paged at 2 AM for the same alerts, and customers waiting on simple bugs. In 2025, still a student, I started tasksmind as a 2 AM Google Doc in Lincoln."
+      "Freshman year I failed classes and was put on academic probation. I turned it around. From freshman through junior year I worked at Chick-fil-A in Lincoln to pay bills, and I landed 5 internships before graduating.",
+      "My parents watched the graduation live from India."
     ],
     photos: [
       ["images/lincoln-suitcases.jpg", "Landing in America, with the bags."],
       ["images/lincoln-chickfila.jpg", "A shift at Chick-fil-A in Lincoln."],
-      ["images/lincoln-ameritas.jpg", "First day at Ameritas.", "center 18%"],
-      ["images/lincoln-ameritas-office.jpg", "The Ameritas office."],
+      ["images/lincoln-ameritas.jpg", "First day at Ameritas."],
       ["images/lincoln-late.jpg", "A late night of building."],
-      ["images/lincoln-diploma.jpg", "Graduation day, with the diploma.", "center 8%"],
-      ["images/lincoln-kiewit.jpg", "Outside Kiewit Hall, College of Engineering.", "center 28%"],
-      ["images/lincoln-portrait.jpg", "Graduation stole, in front of Kiewit Hall.", "center 22%"],
+      ["images/lincoln-diploma.jpg", "Graduation day, with the diploma."],
+      ["images/lincoln-kiewit.jpg", "Outside Kiewit Hall."],
+      ["images/lincoln-portrait.jpg", "Graduation stole, in front of Kiewit Hall."],
       ["images/lincoln-grad-stage.jpg", "Walking at graduation."],
-      ["images/lincoln-friends.jpg", "After the ceremony.", "center 18%"]
+      ["images/lincoln-friends.jpg", "After the ceremony."]
     ]
   },
   sf: {
     title: "San Francisco",
     body: [
-      "In May 2026 I drove about 1,600 miles from Nebraska to San Francisco with my cofounder Chiradeep Debnath.",
-      "I came to the US with no network. No Stanford, no YC, no ex-Palantir group chat. I earned my way in.",
-      "In December 2025 I was accepted into the Dedalus Labs Break In Program, and I co-hosted AI Music GenJam, Sonura Studio, at The Residency in SF."
+      "In May 2026 I drove about 1,600 miles from Nebraska to San Francisco.",
+      "I came to the US with no network. I live here now, and this is where the days happen.",
+      "On weekends I drive the coast, walk in the morning, and keep the city close."
     ],
     photos: [
       ["images/sf-bridge.jpg", "The Golden Gate."],
-      ["images/sf-july.jpg", "Fourth of July, with the team."],
       ["images/sf-coast.jpg", "On the coast."],
       ["images/sf-pacifica.jpg", "Pacifica, on a Saturday drive."],
-      ["images/sf-downtown.jpg", "Downtown San Francisco.", "center 28%"],
+      ["images/sf-downtown.jpg", "Downtown San Francisco."],
       ["images/sf-street.jpg", "A streetcar on Market Street."],
       ["images/sf-hill.jpg", "A San Francisco hill, looking down the street."],
       ["images/sf-walk.jpg", "A Sunday morning walk."],
-      ["images/sf-techweek.jpg", "A Tech Week day in San Francisco.", "center 22%"],
-      ["images/sf-sfo.jpg", "Dropping Chiradeep at SFO.", "center 22%"],
-      ["images/sf-dinner.jpg", "Break In anniversary dinner."]
+      ["images/sf-rain.jpg", "Driving in San Francisco rain, back from Mumbai."]
     ]
   }
 };
 
-const chips = {
-  Slack: "A customer report can start here.",
-  GitHub: "The fix lands as a pull request for a human engineer to approve.",
-  Sentry: "A report can also start from Sentry.",
-  Jira: "A report can start from Jira.",
-  Linear: "A report can start from Linear.",
-  Vercel: "Deploy context is part of the investigation.",
-  PagerDuty: "The work sits next to the tools teams already use on call.",
-  Datadog: "Logs and traces are part of finding the root cause.",
-  MCP: "A hosted tasksmind MCP went live in Claude Code on November 30, 2026."
-};
-
-const beliefs = [
-  ["Root cause is the hard part.", "Writing a fix is getting cheap. Understanding what actually broke across code, infrastructure, logs, and recent deploys is the hard part."],
-  ["Reliability is not a benchmark.", "What matters is whether engineers trust an agent's pull requests enough to ship them to production."],
-  ["Outcomes, not prompts.", "A customer bug should start the investigation on its own, with a human approving before anything ships."],
-  ["Merged is not shipped.", "Telling a customer the bug is fixed before the deploy is live breaks trust."],
-  ["Price the outcome.", "Seats charge you for hiring engineers. Tokens push agents to read fewer logs. Pricing should follow outcomes."],
-  ["Watch the product in the room.", "In person beats a call for product feedback. Watching someone actually use the product shows what a call hides."]
-];
-
 const keepsakes = {
-  baxate: "Baxate is my cat. Click received. He would like the credit.",
+  baxate: "Baxate is my cat.",
   paneer: "Vegetarian, and a big paneer fan.",
   cs: "I played 5 LAN CS:GO tournaments in Mumbai.",
   messi: "Messi and Argentina.",
@@ -101,40 +76,17 @@ function toast(message) {
   el.hidden = false;
   el.textContent = message;
   clearTimeout(toast.timer);
-  toast.timer = setTimeout(() => { el.hidden = true; }, 3200);
+  toast.timer = setTimeout(() => { el.hidden = true; }, 2800);
 }
 
-function sfParts() {
-  const fmt = new Intl.DateTimeFormat("en-US", {
+function renderClock() {
+  const label = new Intl.DateTimeFormat("en-US", {
     timeZone: "America/Los_Angeles",
     hour: "numeric",
     minute: "2-digit",
     hour12: true
-  });
-  const hourFmt = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/Los_Angeles",
-    hour: "numeric",
-    hour12: false
-  });
-  return { label: fmt.format(new Date()), hour: Number(hourFmt.format(new Date())) };
-}
-
-function renderClock() {
-  const { label, hour } = sfParts();
+  }).format(new Date());
   $$("[data-clock]").forEach((el) => { el.textContent = label + " PT"; });
-  const late = hour >= 21 || hour < 5;
-  const note = $("#late-note");
-  if (note) note.hidden = !late;
-}
-
-function setNight(on) {
-  document.body.classList.toggle("night", on);
-  const btn = $("#night-btn");
-  if (btn) {
-    btn.setAttribute("aria-pressed", on ? "true" : "false");
-    btn.textContent = on ? "Day" : "2 AM";
-  }
-  localStorage.setItem("vp-night", on ? "1" : "0");
 }
 
 function openPhoto(src, caption) {
@@ -155,25 +107,19 @@ function bindPhotoButtons(root) {
 
 function showPlace(id) {
   const place = places[id];
-  $$(".city").forEach((btn) => btn.setAttribute("aria-pressed", btn.dataset.place === id ? "true" : "false"));
-  const story = $("#story");
-  story.innerHTML = "<h4>" + place.title + "</h4>" + place.body.map((p) => "<p>" + p + "</p>").join("");
+  $$(".city").forEach((btn) => btn.setAttribute("aria-selected", btn.dataset.place === id ? "true" : "false"));
+  $("#story").innerHTML = "<h3>" + place.title + "</h3>" + place.body.map((p) => "<p>" + p + "</p>").join("");
   const gallery = $("#place-gallery");
-  gallery.innerHTML = place.photos.map(([src, cap, pos]) => {
-    const position = pos ? " style=\"object-position:" + pos + "\"" : "";
-    return "<figure><button class=\"photo-open\" type=\"button\" data-full=\"" + src + "\" data-cap=\"" + cap + "\"><img src=\"" + src + "\" alt=\"" + cap + "\" loading=\"lazy\"" + position + "></button><figcaption>" + cap + "</figcaption></figure>";
+  gallery.innerHTML = place.photos.map(([src, cap]) => {
+    return "<figure><button class=\"photo-open\" type=\"button\" data-full=\"" + src + "\" data-cap=\"" + cap + "\"><img src=\"" + src + "\" alt=\"" + cap + "\" loading=\"lazy\"></button><figcaption>" + cap + "</figcaption></figure>";
   }).join("");
   bindPhotoButtons(gallery);
 }
 
-function openSite(place) {
+function openSite() {
   $("#cover").hidden = true;
   $("#site").hidden = false;
   sessionStorage.setItem("vp-open", "1");
-  if (place) {
-    showPlace(place);
-    $("#road").scrollIntoView({ block: "start" });
-  }
   $("#main").focus({ preventScroll: true });
 }
 
@@ -181,86 +127,18 @@ function initCover() {
   if (sessionStorage.getItem("vp-open") === "1") {
     $("#cover").hidden = true;
     $("#site").hidden = false;
-  } else {
-    $("#cover").hidden = false;
-    $("#site").hidden = true;
   }
-  $("#open-map").addEventListener("click", () => openSite());
-  $$("[data-open-place]").forEach((btn) => {
-    btn.addEventListener("click", () => openSite(btn.dataset.openPlace));
-  });
-}
-
-function initNav() {
-  const menu = $("#menu-btn");
-  const nav = $("#nav");
-  menu.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    menu.setAttribute("aria-expanded", open ? "true" : "false");
-  });
-  nav.addEventListener("click", (e) => {
-    if (e.target.matches("a")) {
-      nav.classList.remove("open");
-      menu.setAttribute("aria-expanded", "false");
-    }
-  });
+  $("#open-map").addEventListener("click", openSite);
+  $("#open-me").addEventListener("click", openSite);
 }
 
 function initPlaces() {
   $$(".city").forEach((btn) => btn.addEventListener("click", () => showPlace(btn.dataset.place)));
   showPlace("sf");
-  let taps = 0;
-  $("#route-line").addEventListener("click", () => {
-    taps += 1;
-    if (taps >= 3) {
-      toast("No Stanford, no YC, no ex-Palantir group chat.");
-      taps = 0;
-    }
-  });
-}
-
-function initChips() {
-  const note = $("#chip-note");
-  $$(".chip").forEach((chip) => {
-    chip.addEventListener("click", () => {
-      $$(".chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
-      chip.setAttribute("aria-pressed", "true");
-      note.textContent = chips[chip.dataset.chip];
-    });
-  });
-}
-
-function initLoop() {
-  const buttons = $$(".loop button");
-  buttons.forEach((btn, i) => {
-    btn.addEventListener("click", () => {
-      buttons.forEach((b) => b.removeAttribute("aria-current"));
-      btn.setAttribute("aria-current", "step");
-      if (i === buttons.length - 1) {
-        toast("The bug isn't fixed until the customer who reported it hears back.");
-      }
-    });
-  });
-}
-
-function initBeliefs() {
-  const list = $("#beliefs");
-  beliefs.forEach(([title, text], i) => {
-    const btn = document.createElement("button");
-    btn.className = "belief";
-    btn.type = "button";
-    btn.setAttribute("aria-expanded", i === 0 ? "true" : "false");
-    btn.innerHTML = "<strong>" + title + "</strong><p>" + text + "</p>";
-    btn.addEventListener("click", () => {
-      const open = btn.getAttribute("aria-expanded") === "true";
-      btn.setAttribute("aria-expanded", open ? "false" : "true");
-    });
-    list.appendChild(btn);
-  });
 }
 
 function initKeepsakes() {
-  $$(".keepsake").forEach((btn) => {
+  $$("[data-keep]").forEach((btn) => {
     btn.addEventListener("click", () => toast(keepsakes[btn.dataset.keep]));
   });
 }
@@ -285,39 +163,11 @@ function initPhotos() {
   });
 }
 
-function initClock() {
-  renderClock();
-  setInterval(renderClock, 30000);
-  $$("[data-clock]").forEach((el) => {
-    el.addEventListener("click", () => {
-      setNight(true);
-      toast("tasksmind started at 2 AM, in a Google Doc in Lincoln.");
-    });
-  });
-}
-
-function initNight() {
-  const saved = localStorage.getItem("vp-night");
-  if (saved === "1") setNight(true);
-  else if (saved === "0") setNight(false);
-  else {
-    const hour = sfParts().hour;
-    setNight(hour >= 21 || hour < 5);
-  }
-  $("#night-btn").addEventListener("click", () => {
-    setNight(!document.body.classList.contains("night"));
-  });
-}
-
 document.addEventListener("DOMContentLoaded", () => {
   initCover();
-  initNav();
   initPlaces();
-  initChips();
-  initLoop();
-  initBeliefs();
   initKeepsakes();
   initPhotos();
-  initNight();
-  initClock();
+  renderClock();
+  setInterval(renderClock, 30000);
 });
