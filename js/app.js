@@ -108,20 +108,111 @@ const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
 function toast(message) {
   const el = $("#toast");
+  if (!el) return;
   el.hidden = false;
   el.textContent = message;
   clearTimeout(toast.timer);
   toast.timer = setTimeout(() => { el.hidden = true; }, 2800);
 }
 
+const clockZones = [
+  ["America/Los_Angeles", "PT", "San Francisco"],
+  ["Asia/Kolkata", "IST", "Mumbai"],
+  ["America/Chicago", "CT", "Lincoln"]
+];
+let clockIndex = 0;
+
+function agoLabel(iso) {
+  const then = new Date(iso).getTime();
+  const mins = Math.max(0, Math.round((Date.now() - then) / 60000));
+  if (mins < 60) return mins <= 1 ? "just now" : mins + " min ago";
+  const hours = Math.round(mins / 60);
+  if (hours < 24) return hours === 1 ? "1 hour ago" : hours + " hours ago";
+  const days = Math.round(hours / 24);
+  if (days < 30) return days === 1 ? "1 day ago" : days + " days ago";
+  const months = Math.round(days / 30);
+  return months === 1 ? "1 mo ago" : months + " mos ago";
+}
+
+function renderAgo() {
+  $$("[data-ago]").forEach((el) => {
+    const label = agoLabel(el.dataset.ago);
+    el.textContent = el.classList.contains("edited") ? "edited " + label : label;
+  });
+}
+
 function renderClock() {
+  const [zone, abbr] = clockZones[clockIndex];
   const label = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/Los_Angeles",
+    timeZone: zone,
     hour: "numeric",
     minute: "2-digit",
     hour12: true
   }).format(new Date());
-  $$("[data-clock]").forEach((el) => { el.textContent = label + " PT"; });
+  $$("[data-clock]").forEach((el) => { el.textContent = label + " " + abbr; });
+}
+
+function initClock() {
+  const btn = $("#clock");
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    clockIndex = (clockIndex + 1) % clockZones.length;
+    renderClock();
+    toast(clockZones[clockIndex][2] + " time.");
+  });
+}
+
+function initView() {
+  const btn = $("#view-toggle");
+  const apply = (mode) => {
+    document.body.classList.toggle("text-mode", mode === "text");
+    if (btn) btn.textContent = mode === "text" ? "Wallpaper" : "Text";
+    localStorage.setItem("vp-view", mode);
+  };
+  apply(localStorage.getItem("vp-view") === "text" ? "text" : "wallpaper");
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    apply(document.body.classList.contains("text-mode") ? "wallpaper" : "text");
+  });
+}
+
+function initEggs() {
+  const words = {
+    baxate: "Baxate heard that.",
+    paneer: "Paneer is still the favorite.",
+    mumbai: "Mumbai is still home.",
+    lincoln: "Lincoln is where college happened.",
+    vatsal: "You found the name."
+  };
+  let typed = "";
+  document.addEventListener("keydown", (e) => {
+    if (e.key.length !== 1 || e.metaKey || e.ctrlKey || e.altKey) return;
+    const tag = (e.target && e.target.tagName) || "";
+    if (tag === "INPUT" || tag === "TEXTAREA") return;
+    typed = (typed + e.key.toLowerCase()).slice(-12);
+    Object.keys(words).forEach((word) => {
+      if (typed.endsWith(word)) toast(words[word]);
+    });
+  });
+  const mark = $(".mark");
+  let taps = 0;
+  let tapTimer = 0;
+  if (mark) {
+    mark.addEventListener("click", (e) => {
+      taps += 1;
+      clearTimeout(tapTimer);
+      tapTimer = setTimeout(() => { taps = 0; }, 900);
+      if (taps >= 3) {
+        e.preventDefault();
+        taps = 0;
+        toast("Still figuring things out. Still building.");
+      }
+    });
+  }
+  const fine = $("#fine-print");
+  if (fine) {
+    fine.addEventListener("click", () => toast("A few things on this page are meant to be found."));
+  }
 }
 
 function openPhoto(src, caption) {
@@ -159,6 +250,7 @@ function openSite() {
 }
 
 function initCover() {
+  if (!$("#cover")) return;
   if (sessionStorage.getItem("vp-open") === "1") {
     $("#cover").hidden = true;
     $("#site").hidden = false;
@@ -185,6 +277,7 @@ function initKeepsakes() {
 function initPhotos() {
   bindPhotoButtons(document);
   const box = $("#lightbox");
+  if (!box) return;
   const closePhoto = () => {
     box.close();
     const img = $("#lightbox-img");
@@ -205,8 +298,12 @@ function initPhotos() {
 document.addEventListener("DOMContentLoaded", () => {
   initCover();
   initPhotos();
-  initJourney();
+  if ($("#years")) initJourney();
   initKeepsakes();
+  initClock();
+  initView();
+  initEggs();
   renderClock();
+  renderAgo();
   setInterval(renderClock, 30000);
 });

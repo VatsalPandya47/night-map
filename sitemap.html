@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map of the site, Vatsal Pandya</title>
+  <meta name="description" content="Every page on Vatsal Pandya's personal site.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="site">
+    <header class="top">
+      <a class="mark" href="index.html">vatsal</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="index.html#hello">Say hi</a>
+        <button class="view-toggle" id="view-toggle" type="button">Text</button>
+      </nav>
+      <button class="clock" id="clock" type="button" aria-label="Show the time in another city"><span data-clock>time</span></button>
+    </header>
+    <main id="main" class="page-main" tabindex="-1">
+      <section aria-labelledby="map-title">
+        <p class="kicker">Map of the site</p>
+        <h1 id="map-title">Every page</h1>
+        <p class="lede">The public pages, and the parts of the home page worth opening.</p>
+        <ul class="map-list">
+          <li><a href="index.html">Home</a><span>index.html</span><p>The cover, the introduction, and the longer page.</p></li>
+          <li><a href="index.html#journey">The road</a><span>#journey</span><p>Mumbai, then 2022 through 2026.</p></li>
+          <li><a href="index.html#building">Building</a><span>#building</span><p>TasksMind, earlier projects, work, and school.</p></li>
+          <li><a href="index.html#life">Life</a><span>#life</span><p>Baxate, the gym, drives, and the keepsakes.</p></li>
+          <li><a href="index.html#small">Small things</a><span>#small</span><p>Early notes, places, and what is current.</p></li>
+          <li><a href="index.html#writing">Writing</a><span>#writing</span><p>Public notes and the Nebraska profile.</p></li>
+          <li><a href="changelog.html">Changelog</a><span>changelog.html</span><p>What changed, and what is still open.</p></li>
+          <li><a href="sitemap.html">Map of the site</a><span>sitemap.html</span><p>This page.</p></li>
+        </ul>
+      </section>
+      <footer>
+        <p class="fine" id="fine-print">Vatsal Janak Pandya. Still building. Still curious.</p>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" hidden role="status"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

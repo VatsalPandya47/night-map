@@ -149,6 +149,45 @@ a { color: inherit; }
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
+.view-toggle {
+  font-size: 13px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+body.text-mode {
+  background: var(--paper);
+}
+.origin, .soon {
+  color: var(--muted);
+  font-size: 14px;
+}
+.origin a, .index a { text-underline-offset: 3px; }
+.edited { color: var(--muted); }
+.notes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 28px;
+}
+.subhead.tight { margin-top: 8px; font-size: 24px; }
+.plain {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+.plain li { margin: 0 0 6px; }
+.index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 22px;
+}
+.index a { color: var(--muted); font-size: 13px; text-decoration: none; }
+.index a:hover { color: var(--ink); text-decoration: underline; }
+.log, .map-list { list-style: none; margin: 18px 0 0; padding: 0; }
+.log li, .map-list li { padding: 14px 0; border-top: 1px solid var(--line); }
+.log time, .map-list span { display: block; color: var(--muted); font-size: 13px; }
+.log p, .map-list p { margin: 4px 0 0; }
+.page-main { padding-top: 36px; }
 
 main {
   width: min(980px, 100%);
@@ -377,7 +416,7 @@ footer p { margin: 0; max-width: 48ch; }
   .panel { aspect-ratio: 16 / 9; border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.55); }
   .panel:first-child { border-top: 0; }
   .open-map { margin-top: 16px; }
-  .intro, .route, .gallery, .life-grid, .build-lead, .keeps { grid-template-columns: 1fr; }
+  .intro, .route, .gallery, .life-grid, .build-lead, .keeps, .notes-grid { grid-template-columns: 1fr; }
   .milestones li, .roles li { grid-template-columns: 1fr; gap: 4px; }
   .roles strong, .roles em { grid-column: auto; }
   .face { max-width: 260px; }

@@ -2,6 +2,8 @@
 
 Personal site for Vatsal Pandya. Mumbai, Lincoln, San Francisco, the work, and life outside it.
 
+Pages: `index.html`, `changelog.html`, `sitemap.html`, and `404.html`.
+
 ## Run locally
 
 Open `index.html` in a browser, or serve the folder:
