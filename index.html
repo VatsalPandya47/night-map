@@ -22,59 +22,188 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <div class="cover" id="cover">
-    <p class="cover-name">vatsal</p>
+    <p class="cover-kicker">Mumbai, then Lincoln, now San Francisco</p>
+    <h1 class="cover-name">Vatsal Pandya</h1>
     <button class="atlas" id="open-map" type="button" aria-label="Open the map">
       <span class="panel">
-        <img src="images/mumbai-night.jpg" alt="">
+        <img src="images/mumbai-roofs.jpg" alt="Mumbai rooftops">
         <em>Mumbai</em>
       </span>
-      <span class="panel">
-        <img src="images/lincoln-kiewit.jpg" alt="">
+      <span class="panel lincoln">
+        <img src="images/cover-lincoln.jpg" alt="Kiewit Hall in Lincoln">
         <em>Lincoln</em>
       </span>
       <span class="panel">
-        <img src="images/sf-bridge.jpg" alt="">
+        <img src="images/sf-bridge.jpg" alt="The Golden Gate">
         <em>San Francisco</em>
       </span>
     </button>
-    <button class="open-me" id="open-me" type="button">open me</button>
-    <p class="cover-foot">Mumbai, Lincoln, San Francisco</p>
+    <button class="open-map" id="open-me" type="button">Open the map</button>
   </div>
 
   <div class="site" id="site" hidden>
     <header class="top">
       <a class="mark" href="#main">vatsal</a>
       <nav class="nav" aria-label="Primary">
-        <a href="#road">The road</a>
+        <a href="#journey">Journey</a>
+        <a href="#building">Building</a>
         <a href="#life">Life</a>
+        <a href="#writing">Writing</a>
         <a href="#hello">Say hi</a>
       </nav>
       <p class="clock"><span data-clock>time</span></p>
     </header>
 
     <main id="main" tabindex="-1">
-      <section class="intro" aria-labelledby="hello-title">
+      <section class="intro" id="home" aria-labelledby="hello-title">
         <img class="face" src="images/hero.jpg" alt="Vatsal Pandya on the coast" width="1050" height="1400">
         <div>
           <p class="kicker">San Francisco</p>
           <h1 id="hello-title">Hi. I'm Vatsal.</h1>
-          <p>I grew up in Mumbai. I went to college in Lincoln, Nebraska. I live in San Francisco now.</p>
-          <p>This page is the longer version. The cities, the people at home, and the small things I keep close.</p>
+          <p>I grew up in Mumbai, went to college in Lincoln, and live in San Francisco now. I build software, and I started a company before I graduated.</p>
+          <p>This page is the longer version. The road here, the work, and the parts of life that are not a job title.</p>
+          <p class="now">Currently building <a href="https://www.tasksmind.com">TasksMind</a>, and still learning how to be a better engineer, founder, and person.</p>
         </div>
       </section>
 
-      <section id="road" aria-labelledby="road-title">
+      <section class="route" aria-label="Three places">
+        <figure>
+          <button class="photo-open" type="button" data-full="images/mumbai-night.jpg" data-cap="Mumbai at night, where I grew up.">
+            <img src="images/mumbai-night.jpg" alt="Mumbai skyline at night">
+          </button>
+          <figcaption>Mumbai</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/lincoln-kiewit.jpg" data-cap="Kiewit Hall, University of Nebraska-Lincoln.">
+            <img src="images/lincoln-kiewit.jpg" alt="Kiewit Hall in Lincoln">
+          </button>
+          <figcaption>Lincoln</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/sf-coast.jpg" data-cap="The coast, a short drive from the city.">
+            <img src="images/sf-coast.jpg" alt="Vatsal on the San Francisco coast">
+          </button>
+          <figcaption>San Francisco</figcaption>
+        </figure>
+      </section>
+
+      <section id="journey" aria-labelledby="journey-title">
         <div class="section-head">
-          <h2 id="road-title">The road</h2>
-          <p>Three cities. Choose one.</p>
+          <h2 id="journey-title">The road</h2>
+          <p>Choose a year.</p>
         </div>
-        <div class="cities" role="tablist" aria-label="Cities">
-          <button class="city" type="button" role="tab" data-place="mumbai" aria-selected="false">Mumbai</button>
-          <button class="city" type="button" role="tab" data-place="lincoln" aria-selected="false">Lincoln</button>
-          <button class="city" type="button" role="tab" data-place="sf" aria-selected="true">San Francisco</button>
+        <div class="years" role="tablist" aria-label="Years" id="years"></div>
+        <article class="story" id="journey-story" aria-live="polite"></article>
+        <div class="gallery" id="journey-gallery"></div>
+      </section>
+
+      <section id="building" aria-labelledby="building-title">
+        <div class="section-head">
+          <h2 id="building-title">Building</h2>
+          <p>The work, in order.</p>
         </div>
-        <article class="story" id="story" aria-live="polite"></article>
-        <div class="gallery" id="place-gallery"></div>
+        <div class="build-lead">
+          <div>
+            <p class="kicker">TasksMind</p>
+            <h3>Fix the bug. Keep the customer.</h3>
+            <p>I started TasksMind in June 2025, while I was still a student. It began as an AI chief of staff that turned conversations into tasks, then moved toward agents that can investigate a production problem and open a pull request for a person to review.</p>
+            <p>Today it looks at customer-reported software bugs. It reads the report, the code, the logs, and recent changes, looks for the cause, and proposes a fix. A person still approves the change.</p>
+            <p>I build it with co-founders Kashish Syed and Thang Do. The company is backed by Forum Ventures and Right Side Capital Management, and it is part of NVIDIA Inception.</p>
+            <p><a href="https://www.tasksmind.com">tasksmind.com</a></p>
+          </div>
+          <figure>
+            <button class="photo-open" type="button" data-full="images/work-desk.jpg" data-cap="A late desk in San Francisco.">
+              <img src="images/work-desk.jpg" alt="Vatsal at his desk">
+            </button>
+            <figcaption>At the desk.</figcaption>
+          </figure>
+        </div>
+
+        <ol class="milestones">
+          <li><span>June 2025</span><p>Started TasksMind as a student founder.</p></li>
+          <li><span>Late 2025</span><p>The work moved from meeting notes toward engineering agents.</p></li>
+          <li><span>Winter 2025</span><p>Dedalus Labs Break In, a short founder residency in San Francisco.</p></li>
+          <li><span>April 2026</span><p>Forum Ventures, Founder in Residence.</p></li>
+          <li><span>May 2026</span><p>Moved to San Francisco to build full time.</p></li>
+          <li><span>June 2026</span><p>Focused the company on customer-reported bugs.</p></li>
+          <li><span>Summer 2026</span><p>16VC Summer Founder Fellowship.</p></li>
+          <li><span>November 2026</span><p>Shipped a hosted MCP server, so coding tools can ask about an incident from the terminal.</p></li>
+        </ol>
+
+        <div class="gallery build-photos">
+          <figure>
+            <button class="photo-open" type="button" data-full="images/team.jpg" data-cap="The TasksMind team, in company hoodies.">
+              <img src="images/team.jpg" alt="The TasksMind team">
+            </button>
+            <figcaption>The team.</figcaption>
+          </figure>
+          <figure>
+            <button class="photo-open" type="button" data-full="images/sf-july.jpg" data-cap="At the Golden Gate, with friends from the work.">
+              <img src="images/sf-july.jpg" alt="Vatsal and friends at the Golden Gate">
+            </button>
+            <figcaption>A day at the bridge.</figcaption>
+          </figure>
+          <figure>
+            <button class="photo-open" type="button" data-full="images/work-shirt.jpg" data-cap="The company shirt, held up at home.">
+              <img src="images/work-shirt.jpg" alt="Vatsal holding a TasksMind shirt">
+            </button>
+            <figcaption>The shirt.</figcaption>
+          </figure>
+        </div>
+
+        <h3 class="subhead">Before the company</h3>
+        <p class="lede">The early projects were Discord bots, dashboards, automation, and small apps. That is where I learned to turn an idea into something that runs.</p>
+        <ul class="projects">
+          <li>
+            <strong>TasksMind, first version</strong>
+            <span>An AI chief of staff across desktop and web, built to turn conversations into tasks.</span>
+          </li>
+          <li>
+            <strong>DPA Auctions capstone</strong>
+            <span>Led a six-person student team on an AI asset-management project for the auction industry.</span>
+          </li>
+          <li>
+            <strong>VEXU Robotics</strong>
+            <span>Programmed competition robots at Nebraska, from 2022 to 2025.</span>
+          </li>
+        </ul>
+
+        <h3 class="subhead">Work</h3>
+        <ol class="roles">
+          <li><span>June 2025 to now</span><strong>TasksMind</strong><em>Founder and CEO</em></li>
+          <li><span>June 2026 to August 2026</span><strong>16VC</strong><em>Fellow, Summer Founder Fellowship</em></li>
+          <li><span>April 2026 to June 2026</span><strong>Forum Ventures</strong><em>Founder in Residence</em></li>
+          <li><span>March 2026 to April 2026</span><strong>Nebraska Cornhuskers</strong><em>Data Analyst</em></li>
+          <li><span>December 2025 to January 2026</span><strong>Dedalus Labs</strong><em>Founder in Residence, Break In</em></li>
+          <li><span>August 2025 to May 2026</span><strong>DPA Auctions</strong><em>Squad Lead and Product Manager</em></li>
+          <li><span>May 2025 to September 2025</span><strong>University of Nebraska System</strong><em>Information Technology</em></li>
+          <li><span>February 2025 to May 2025</span><strong>Opendorse</strong><em>Full Stack Software Engineer</em></li>
+          <li><span>February 2024 to February 2025</span><strong>Ameritas</strong><em>Software Engineering and Automation</em></li>
+          <li><span>September 2022 to February 2024</span><strong>Chick-fil-A</strong><em>Cashier, my first job</em></li>
+        </ol>
+
+        <h3 class="subhead">School</h3>
+        <p class="lede">University of Nebraska-Lincoln, 2022 to 2026. Bachelor of Science in Data Science, with a minor in Computer Science. Global Laureate Scholarship. Before that, St. Xavier's High School in Mumbai, and higher secondary at Nirmala Memorial Foundation College.</p>
+        <div class="gallery school-photos">
+          <figure>
+            <button class="photo-open" type="button" data-full="images/lincoln-diploma.jpg" data-cap="Graduation day, with the diploma.">
+              <img src="images/lincoln-diploma.jpg" alt="Vatsal with his diploma">
+            </button>
+            <figcaption>The diploma.</figcaption>
+          </figure>
+          <figure>
+            <button class="photo-open" type="button" data-full="images/lincoln-grad-stage.jpg" data-cap="Walking at graduation.">
+              <img src="images/lincoln-grad-stage.jpg" alt="Vatsal walking at graduation">
+            </button>
+            <figcaption>On the stage.</figcaption>
+          </figure>
+          <figure>
+            <button class="photo-open" type="button" data-full="images/lincoln-ameritas-office.jpg" data-cap="Outside Ameritas in Lincoln, where the first engineering job was.">
+              <img src="images/lincoln-ameritas-office.jpg" alt="The Ameritas building in Lincoln">
+            </button>
+            <figcaption>Ameritas, Lincoln.</figcaption>
+          </figure>
+        </div>
       </section>
 
       <section id="life" aria-labelledby="life-title">
@@ -82,42 +211,64 @@
           <h2 id="life-title">Life</h2>
           <p>What does not fit on a resume.</p>
         </div>
+        <div class="life-copy">
+          <p>I like driving, especially the idea of a German car someday. Sundays are for the city and the coast. I train, I walk, and I eat as a Gujarati vegetarian. Paneer is still the favorite. Music is all over the place, from country to Drake to Fred again...</p>
+          <p>Baxate is my tuxedo cat, and the unofficial coworker. I take pictures of ordinary days, roads, and the people who show up in them.</p>
+        </div>
         <div class="life-grid">
           <figure>
             <button class="photo-open" type="button" data-full="images/off-baxate.jpg" data-cap="Baxate, at home.">
-              <img src="images/off-baxate.jpg" alt="Vatsal with his cat Baxate" width="1399" height="1866">
+              <img src="images/off-baxate.jpg" alt="Vatsal with his cat Baxate">
             </button>
             <figcaption>Baxate</figcaption>
           </figure>
           <figure>
             <button class="photo-open" type="button" data-full="images/off-baxate-car.jpg" data-cap="Baxate, riding shotgun.">
-              <img src="images/off-baxate-car.jpg" alt="Baxate in the passenger seat" width="1399" height="1866" loading="lazy">
+              <img src="images/off-baxate-car.jpg" alt="Baxate in the passenger seat" loading="lazy">
             </button>
             <figcaption>Riding shotgun</figcaption>
           </figure>
           <figure>
-            <button class="photo-open" type="button" data-full="images/off-costco.jpg" data-cap="Sourdough at Costco.">
-              <img src="images/off-costco.jpg" alt="Vatsal holding sourdough at Costco" width="1050" height="1400" loading="lazy">
-            </button>
-            <figcaption>Sourdough</figcaption>
-          </figure>
-          <figure>
             <button class="photo-open" type="button" data-full="images/off-gym.jpg" data-cap="At the gym.">
-              <img src="images/off-gym.jpg" alt="Vatsal at the gym" width="1399" height="1866" loading="lazy">
+              <img src="images/off-gym.jpg" alt="Vatsal at the gym" loading="lazy">
             </button>
             <figcaption>The gym</figcaption>
           </figure>
           <figure>
+            <button class="photo-open" type="button" data-full="images/off-costco.jpg" data-cap="Sourdough at Costco.">
+              <img src="images/off-costco.jpg" alt="Vatsal holding sourdough at Costco" loading="lazy">
+            </button>
+            <figcaption>Sourdough</figcaption>
+          </figure>
+          <figure>
             <button class="photo-open" type="button" data-full="images/off-dinner.jpg" data-cap="Christmas dinner at Kailash Parbat in Santa Clara.">
-              <img src="images/off-dinner.jpg" alt="Christmas dinner in Santa Clara" width="1050" height="1400" loading="lazy">
+              <img src="images/off-dinner.jpg" alt="Christmas dinner in Santa Clara" loading="lazy">
             </button>
             <figcaption>Christmas dinner</figcaption>
           </figure>
           <figure>
-            <button class="photo-open" type="button" data-full="images/off-tree.jpg" data-cap="Last Christmas, at a residency hacker house.">
-              <img src="images/off-tree.jpg" alt="A lit Christmas tree" width="1050" height="1365" loading="lazy">
+            <button class="photo-open" type="button" data-full="images/sf-pacifica.jpg" data-cap="Pacifica, on a Saturday drive.">
+              <img src="images/sf-pacifica.jpg" alt="Pacifica coastline" loading="lazy">
             </button>
-            <figcaption>Last Christmas</figcaption>
+            <figcaption>A Saturday drive</figcaption>
+          </figure>
+          <figure>
+            <button class="photo-open" type="button" data-full="images/sf-walk.jpg" data-cap="A Sunday morning walk.">
+              <img src="images/sf-walk.jpg" alt="A Sunday walk in San Francisco" loading="lazy">
+            </button>
+            <figcaption>Sunday walk</figcaption>
+          </figure>
+          <figure>
+            <button class="photo-open" type="button" data-full="images/sf-dinner.jpg" data-cap="Dinner in the city.">
+              <img src="images/sf-dinner.jpg" alt="Dinner with friends in San Francisco" loading="lazy">
+            </button>
+            <figcaption>Dinner in the city</figcaption>
+          </figure>
+          <figure>
+            <button class="photo-open" type="button" data-full="images/off-christmas.jpg" data-cap="A Christmas tree at home.">
+              <img src="images/off-christmas.jpg" alt="A lit Christmas tree" loading="lazy">
+            </button>
+            <figcaption>Christmas at home</figcaption>
           </figure>
         </div>
         <ul class="keeps">
@@ -130,16 +281,46 @@
         </ul>
       </section>
 
+      <section id="writing" aria-labelledby="writing-title">
+        <div class="section-head">
+          <h2 id="writing-title">Writing</h2>
+          <p>Notes I have already put out.</p>
+        </div>
+        <p class="lede">I write about leaving home at 18, building before I felt ready, and the ordinary work of a first company. These are public notes, not a finished book.</p>
+        <ul class="notes">
+          <li>
+            <a href="https://www.linkedin.com/posts/vatsaljanakpandya_a-little-sunday-morning-reflection-moving-activity-7537942641309663232-tnP0">A Sunday morning reflection</a>
+            <span>Moving from India at 18, and building in San Francisco at 23.</span>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/posts/vatsaljanakpandya_today-i-graduated-4-years-ago-i-left-activity-7494446009083822080-sK6i">The day I graduated</a>
+            <span>Four years after leaving Mumbai, and what college actually was.</span>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/posts/vatsaljanakpandya_today-marks-3-years-since-i-moved-to-the-activity-7358508549678751745-fMat">Three years after landing</a>
+            <span>Two suitcases, Nebraska, and a plan that did not hold.</span>
+          </li>
+          <li>
+            <a href="https://news.unl.edu/article/pandya-launches-ai-venture-as-graduation-nears">Nebraska Today, May 2026</a>
+            <span>A university profile, written as graduation came close.</span>
+          </li>
+        </ul>
+        <blockquote>
+          <p>Build things. Talk to people. Ask questions. Make mistakes. Stay curious. Keep showing up.</p>
+        </blockquote>
+      </section>
+
       <footer id="hello">
         <h2>Say hi</h2>
-        <p>If you want to talk, write or find me here.</p>
+        <p>If you want to talk, write, or find a time. I am in San Francisco, and I am from Mumbai.</p>
         <div class="links">
+          <a href="https://calendly.com/vatsalpandya-tasksmind/30min">Book a conversation</a>
           <a href="mailto:vatsalpandya@tasksmind.com">Email</a>
           <a href="https://x.com/Vatsalpandya333">X</a>
           <a href="https://www.linkedin.com/in/vatsaljanakpandya/">LinkedIn</a>
           <a href="https://github.com/VatsalPandya47">GitHub</a>
         </div>
-        <p class="fine">Vatsal Pandya. Born November 10, 2003. San Francisco, originally Mumbai.</p>
+        <p class="fine">Vatsal Janak Pandya. Still building. Still curious.</p>
       </footer>
     </main>
   </div>

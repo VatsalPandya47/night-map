@@ -1,8 +1,8 @@
-const places = {
+const years = {
   mumbai: {
     title: "Mumbai",
     body: [
-      "I grew up in Mumbai and went to St. Xavier's. I could not read English properly until 5th grade.",
+      "I grew up in Mumbai, in a Gujarati family, and went to St. Xavier's. I could not read English properly until 5th grade.",
       "In 8th grade I decided I wanted to go to college in the US. I played 5 LAN CS:GO tournaments there, and Mumbai is still home.",
       "In October 2026 I surprised my parents in Mumbai. It was my first trip home in four years."
     ],
@@ -11,52 +11,87 @@ const places = {
       ["images/mumbai-night.jpg", "The Mumbai skyline at night."],
       ["images/mumbai-flight.jpg", "At SFO, flying home to surprise my parents."],
       ["images/mumbai-airport.jpg", "Landing back in Mumbai."],
-      ["images/mumbai-airport-hello.jpg", "Coming home."],
       ["images/mumbai-home.jpg", "Home in Mumbai."],
       ["images/mumbai-mom.jpg", "Home with my mom, after four years."],
-      ["images/mumbai-cake.jpg", "Birthday cake at home."],
       ["images/mumbai-cake-mom.jpg", "Mom feeding me cake, at home in Mumbai."],
-      ["images/mumbai-mirror.jpg", "A quiet morning at home."],
       ["images/mumbai-table.jpg", "A night out in Mumbai."]
     ]
   },
-  lincoln: {
-    title: "Lincoln",
+  y2022: {
+    title: "2022, leaving",
     body: [
-      "In 2022 I left India at 18 on a student visa and a scholarship to attend the University of Nebraska-Lincoln. I was the first in my family to leave India for college.",
-      "Freshman year I failed classes and was put on academic probation. I turned it around. From freshman through junior year I worked at Chick-fil-A in Lincoln to pay bills, and I landed 5 internships before graduating.",
-      "My parents watched the graduation live from India."
+      "In August 2022 I left India at 18, with two suitcases, to attend the University of Nebraska-Lincoln. I was the first in my family to leave India for college.",
+      "I came on a Global Laureate Scholarship. I knew almost nobody. Freshman year I also started my first job, at Chick-fil-A."
     ],
     photos: [
       ["images/lincoln-suitcases.jpg", "Landing in America, with the bags."],
       ["images/lincoln-chickfila.jpg", "A shift at Chick-fil-A in Lincoln."],
-      ["images/lincoln-ameritas.jpg", "First day at Ameritas."],
-      ["images/lincoln-late.jpg", "A late night of building."],
-      ["images/lincoln-diploma.jpg", "Graduation day, with the diploma."],
-      ["images/lincoln-kiewit.jpg", "Outside Kiewit Hall."],
-      ["images/lincoln-portrait.jpg", "Graduation stole, in front of Kiewit Hall."],
-      ["images/lincoln-grad-stage.jpg", "Walking at graduation."],
-      ["images/lincoln-friends.jpg", "After the ceremony."]
+      ["images/lincoln-kiewit.jpg", "Outside Kiewit Hall."]
     ]
   },
-  sf: {
-    title: "San Francisco",
+  y2023: {
+    title: "2023, learning by building",
     body: [
-      "In May 2026 I drove about 1,600 miles from Nebraska to San Francisco.",
-      "I came to the US with no network. I live here now, and this is where the days happen.",
-      "On weekends I drive the coast, walk in the morning, and keep the city close."
+      "Freshman year was rough. I failed classes and was put on academic probation. I turned it around.",
+      "I kept working while I studied, joined VEXU Robotics, and started treating software as something I could make, not only something I could study."
     ],
     photos: [
+      ["images/lincoln-late.jpg", "A late night of building."],
+      ["images/lincoln-chickfila.jpg", "Work that paid the bills while school caught up."],
+      ["images/lincoln-friends.jpg", "Friends from those years."]
+    ]
+  },
+  y2024: {
+    title: "2024, entering the industry",
+    body: [
+      "In February 2024 I started at Ameritas, working on software engineering and automation.",
+      "Finding that first engineering role was not easy. I applied widely, built projects, and kept showing up. The lesson was persistence, and making my own openings."
+    ],
+    photos: [
+      ["images/lincoln-ameritas.jpg", "First day at Ameritas."],
+      ["images/lincoln-ameritas-office.jpg", "The Ameritas building in Lincoln."],
+      ["images/lincoln-late.jpg", "Evenings after the workday."]
+    ]
+  },
+  y2025: {
+    title: "2025, becoming a founder",
+    body: [
+      "In 2025 I worked at Opendorse, then in University of Nebraska System IT, and led a student capstone with DPA Auctions.",
+      "In June I started TasksMind while I was still in school. It began as a meeting assistant. By the end of the year the work was moving toward engineering agents.",
+      "That winter I spent a short residency in San Francisco with Dedalus Labs, and saw the city as a place I might actually live."
+    ],
+    photos: [
+      ["images/work-desk.jpg", "Building, between classes and the company."],
+      ["images/lincoln-portrait.jpg", "Still in Lincoln, while the company was starting."],
+      ["images/sf-sfo.jpg", "Arriving in San Francisco."]
+    ]
+  },
+  y2026: {
+    title: "2026, San Francisco",
+    body: [
+      "In May 2026 I moved to San Francisco to build TasksMind full time. I joined Forum Ventures as a Founder in Residence, then the 16VC Summer Founder Fellowship.",
+      "I graduated from the University of Nebraska-Lincoln with a B.S. in Data Science and a minor in Computer Science. My parents watched from India.",
+      "From side projects in Nebraska to a company in San Francisco, the useful lesson is the same. You do not need the whole plan before you start."
+    ],
+    photos: [
+      ["images/lincoln-diploma.jpg", "Graduation day, with the diploma."],
+      ["images/lincoln-grad-stage.jpg", "Walking at graduation."],
       ["images/sf-bridge.jpg", "The Golden Gate."],
-      ["images/sf-coast.jpg", "On the coast."],
-      ["images/sf-pacifica.jpg", "Pacifica, on a Saturday drive."],
-      ["images/sf-downtown.jpg", "Downtown San Francisco."],
-      ["images/sf-street.jpg", "A streetcar on Market Street."],
-      ["images/sf-hill.jpg", "A San Francisco hill, looking down the street."],
-      ["images/sf-walk.jpg", "A Sunday morning walk."],
-      ["images/sf-rain.jpg", "Driving in San Francisco rain, back from Mumbai."]
+      ["images/sf-techweek.jpg", "A San Francisco street, early in the move."],
+      ["images/sf-rain.jpg", "Driving in San Francisco rain, back from Mumbai."],
+      ["images/team.jpg", "The team, in the city."]
     ]
   }
+};
+
+const yearOrder = ["mumbai", "y2022", "y2023", "y2024", "y2025", "y2026"];
+const yearLabels = {
+  mumbai: "Mumbai",
+  y2022: "2022",
+  y2023: "2023",
+  y2024: "2024",
+  y2025: "2025",
+  y2026: "2026"
 };
 
 const keepsakes = {
@@ -105,12 +140,12 @@ function bindPhotoButtons(root) {
   });
 }
 
-function showPlace(id) {
-  const place = places[id];
-  $$(".city").forEach((btn) => btn.setAttribute("aria-selected", btn.dataset.place === id ? "true" : "false"));
-  $("#story").innerHTML = "<h3>" + place.title + "</h3>" + place.body.map((p) => "<p>" + p + "</p>").join("");
-  const gallery = $("#place-gallery");
-  gallery.innerHTML = place.photos.map(([src, cap]) => {
+function showYear(id) {
+  const year = years[id];
+  $$(".year").forEach((btn) => btn.setAttribute("aria-selected", btn.dataset.year === id ? "true" : "false"));
+  $("#journey-story").innerHTML = "<h3>" + year.title + "</h3>" + year.body.map((p) => "<p>" + p + "</p>").join("");
+  const gallery = $("#journey-gallery");
+  gallery.innerHTML = year.photos.map(([src, cap]) => {
     return "<figure><button class=\"photo-open\" type=\"button\" data-full=\"" + src + "\" data-cap=\"" + cap + "\"><img src=\"" + src + "\" alt=\"" + cap + "\" loading=\"lazy\"></button><figcaption>" + cap + "</figcaption></figure>";
   }).join("");
   bindPhotoButtons(gallery);
@@ -132,9 +167,13 @@ function initCover() {
   $("#open-me").addEventListener("click", openSite);
 }
 
-function initPlaces() {
-  $$(".city").forEach((btn) => btn.addEventListener("click", () => showPlace(btn.dataset.place)));
-  showPlace("sf");
+function initJourney() {
+  const list = $("#years");
+  list.innerHTML = yearOrder.map((id) => {
+    return "<button class=\"year\" type=\"button\" role=\"tab\" data-year=\"" + id + "\" aria-selected=\"false\">" + yearLabels[id] + "</button>";
+  }).join("");
+  $$(".year").forEach((btn) => btn.addEventListener("click", () => showYear(btn.dataset.year)));
+  showYear("mumbai");
 }
 
 function initKeepsakes() {
@@ -165,9 +204,9 @@ function initPhotos() {
 
 document.addEventListener("DOMContentLoaded", () => {
   initCover();
-  initPlaces();
-  initKeepsakes();
   initPhotos();
+  initJourney();
+  initKeepsakes();
   renderClock();
   setInterval(renderClock, 30000);
 });

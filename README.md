@@ -1,6 +1,6 @@
 # Vatsal Pandya
 
-Personal site for Vatsal Pandya.
+Personal site for Vatsal Pandya. Mumbai, Lincoln, San Francisco, the work, and life outside it.
 
 ## Run locally
 
