@@ -12,9 +12,7 @@ const years = {
       ["images/mumbai-flight.jpg", "At SFO, flying home to surprise my parents."],
       ["images/mumbai-airport.jpg", "Landing back in Mumbai."],
       ["images/mumbai-home.jpg", "Home in Mumbai."],
-      ["images/mumbai-mom.jpg", "Home with my mom, after four years."],
-      ["images/mumbai-cake-mom.jpg", "Mom feeding me cake, at home in Mumbai."],
-      ["images/mumbai-table.jpg", "A night out in Mumbai."]
+      ["images/mumbai-mom.jpg", "Home with my mom, after four years."]
     ]
   },
   y2022: {
@@ -77,7 +75,6 @@ const years = {
       ["images/lincoln-diploma.jpg", "Graduation day, with the diploma."],
       ["images/lincoln-grad-stage.jpg", "Walking at graduation."],
       ["images/sf-bridge.jpg", "The Golden Gate."],
-      ["images/sf-techweek.jpg", "A San Francisco street, early in the move."],
       ["images/sf-rain.jpg", "Driving in San Francisco rain, back from Mumbai."],
       ["images/team.jpg", "The team, in the city."]
     ]
@@ -101,6 +98,16 @@ const keepsakes = {
   messi: "Messi and Argentina.",
   drive: "I like driving, the gym, and travel. I used to hate reading. Now I love it.",
   home: "October 2026: first trip home to Mumbai in four years, and a surprise for my parents."
+};
+
+const hashRooms = {
+  home: "about",
+  journey: "road",
+  building: "desk",
+  life: "life",
+  small: "small",
+  writing: "writing",
+  hello: "hello"
 };
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -152,28 +159,10 @@ function renderClock() {
   $$("[data-clock]").forEach((el) => { el.textContent = label + " " + abbr; });
 }
 
-function initClock() {
-  const btn = $("#clock");
-  if (!btn) return;
-  btn.addEventListener("click", () => {
-    clockIndex = (clockIndex + 1) % clockZones.length;
-    renderClock();
-    toast(clockZones[clockIndex][2] + " time.");
-  });
-}
-
-function initView() {
-  const btn = $("#view-toggle");
-  const apply = (mode) => {
-    document.body.classList.toggle("text-mode", mode === "text");
-    if (btn) btn.textContent = mode === "text" ? "Wallpaper" : "Text";
-    localStorage.setItem("vp-view", mode);
-  };
-  apply(localStorage.getItem("vp-view") === "text" ? "text" : "wallpaper");
-  if (!btn) return;
-  btn.addEventListener("click", () => {
-    apply(document.body.classList.contains("text-mode") ? "wallpaper" : "text");
-  });
+function cycleClock() {
+  clockIndex = (clockIndex + 1) % clockZones.length;
+  renderClock();
+  toast(clockZones[clockIndex][2] + " time.");
 }
 
 function initEggs() {
@@ -194,7 +183,7 @@ function initEggs() {
       if (typed.endsWith(word)) toast(words[word]);
     });
   });
-  const mark = $(".mark");
+  const mark = $(".address");
   let taps = 0;
   let tapTimer = 0;
   if (mark) {
@@ -203,15 +192,10 @@ function initEggs() {
       clearTimeout(tapTimer);
       tapTimer = setTimeout(() => { taps = 0; }, 900);
       if (taps >= 3) {
-        e.preventDefault();
         taps = 0;
         toast("Still figuring things out. Still building.");
       }
     });
-  }
-  const fine = $("#fine-print");
-  if (fine) {
-    fine.addEventListener("click", () => toast("A few things on this page are meant to be found."));
   }
 }
 
@@ -233,45 +217,110 @@ function bindPhotoButtons(root) {
 
 function showYear(id) {
   const year = years[id];
-  $$(".year").forEach((btn) => btn.setAttribute("aria-selected", btn.dataset.year === id ? "true" : "false"));
-  $("#journey-story").innerHTML = "<h3>" + year.title + "</h3>" + year.body.map((p) => "<p>" + p + "</p>").join("");
+  const story = $("#journey-story");
   const gallery = $("#journey-gallery");
+  if (!year || !story || !gallery) return;
+  $$(".year").forEach((btn) => btn.setAttribute("aria-selected", btn.dataset.year === id ? "true" : "false"));
+  story.innerHTML = "<h3>" + year.title + "</h3>" + year.body.map((p) => "<p>" + p + "</p>").join("");
   gallery.innerHTML = year.photos.map(([src, cap]) => {
     return "<figure><button class=\"photo-open\" type=\"button\" data-full=\"" + src + "\" data-cap=\"" + cap + "\"><img src=\"" + src + "\" alt=\"" + cap + "\" loading=\"lazy\"></button><figcaption>" + cap + "</figcaption></figure>";
   }).join("");
   bindPhotoButtons(gallery);
 }
 
+function initJourney(root) {
+  const list = $("#years", root);
+  if (!list) return;
+  list.innerHTML = yearOrder.map((id) => {
+    return "<button class=\"year\" type=\"button\" role=\"tab\" data-year=\"" + id + "\" aria-selected=\"false\">" + yearLabels[id] + "</button>";
+  }).join("");
+  $$(".year", list).forEach((btn) => btn.addEventListener("click", () => showYear(btn.dataset.year)));
+  showYear("mumbai");
+}
+
+function bindRoom(root) {
+  bindPhotoButtons(root);
+  initJourney(root);
+  $$("[data-keep]", root).forEach((btn) => {
+    btn.addEventListener("click", () => toast(keepsakes[btn.dataset.keep]));
+  });
+  const clockBtn = $("#clock", root);
+  if (clockBtn) clockBtn.addEventListener("click", cycleClock);
+  const fine = $("#fine-print", root);
+  if (fine) fine.addEventListener("click", () => toast("A few things on this page are meant to be found."));
+  renderClock();
+  renderAgo();
+}
+
+function openRoom(id) {
+  const source = $("#room-" + id);
+  const dialog = $("#room");
+  const body = $("#room-body");
+  if (!source || !dialog || !body) return;
+  body.innerHTML = "";
+  body.appendChild(source.content.cloneNode(true));
+  bindRoom(body);
+  if (typeof dialog.showModal === "function") dialog.showModal();
+  else dialog.setAttribute("open", "");
+}
+
+function closeRoom() {
+  const dialog = $("#room");
+  if (!dialog) return;
+  if (typeof dialog.close === "function") dialog.close();
+  else dialog.removeAttribute("open");
+}
+
 function openSite() {
-  $("#cover").hidden = true;
-  $("#site").hidden = false;
+  const cover = $("#cover");
+  const atlas = $("#atlas");
+  if (!cover || !atlas) return;
+  cover.hidden = true;
+  atlas.hidden = false;
+  document.body.classList.remove("at-cover");
   sessionStorage.setItem("vp-open", "1");
-  $("#main").focus({ preventScroll: true });
+  atlas.scrollIntoView({ block: "start" });
+}
+
+function foldSite() {
+  closeRoom();
+  const cover = $("#cover");
+  const atlas = $("#atlas");
+  if (!cover || !atlas) return;
+  atlas.hidden = true;
+  cover.hidden = false;
+  document.body.classList.add("at-cover");
+  sessionStorage.removeItem("vp-open");
+  window.scrollTo(0, 0);
 }
 
 function initCover() {
   if (!$("#cover")) return;
-  if (sessionStorage.getItem("vp-open") === "1") {
-    $("#cover").hidden = true;
-    $("#site").hidden = false;
-  }
-  $("#open-map").addEventListener("click", openSite);
-  $("#open-me").addEventListener("click", openSite);
-}
-
-function initJourney() {
-  const list = $("#years");
-  list.innerHTML = yearOrder.map((id) => {
-    return "<button class=\"year\" type=\"button\" role=\"tab\" data-year=\"" + id + "\" aria-selected=\"false\">" + yearLabels[id] + "</button>";
-  }).join("");
-  $$(".year").forEach((btn) => btn.addEventListener("click", () => showYear(btn.dataset.year)));
-  showYear("mumbai");
-}
-
-function initKeepsakes() {
-  $$("[data-keep]").forEach((btn) => {
-    btn.addEventListener("click", () => toast(keepsakes[btn.dataset.keep]));
+  if (sessionStorage.getItem("vp-open") === "1" || location.hash) openSite();
+  $("#seal").addEventListener("click", openSite);
+  const fold = $("#fold-map");
+  if (fold) fold.addEventListener("click", foldSite);
+  $$("[data-room]").forEach((btn) => {
+    btn.addEventListener("click", () => openRoom(btn.dataset.room));
   });
+  $$("[data-egg]").forEach((btn) => {
+    btn.addEventListener("click", () => toast(keepsakes[btn.dataset.egg] || "Found it."));
+  });
+  const room = $("#room");
+  $("#room-close").addEventListener("click", closeRoom);
+  $("#room-back").addEventListener("click", closeRoom);
+  room.addEventListener("click", (e) => {
+    if (e.target === room) closeRoom();
+  });
+  const openHash = () => {
+    const hash = location.hash.replace("#", "");
+    if (hashRooms[hash]) {
+      openSite();
+      openRoom(hashRooms[hash]);
+    }
+  };
+  openHash();
+  window.addEventListener("hashchange", openHash);
 }
 
 function initPhotos() {
@@ -298,10 +347,6 @@ function initPhotos() {
 document.addEventListener("DOMContentLoaded", () => {
   initCover();
   initPhotos();
-  if ($("#years")) initJourney();
-  initKeepsakes();
-  initClock();
-  initView();
   initEggs();
   renderClock();
   renderAgo();
