@@ -3,409 +3,415 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Long Road of Vatsal Pandya</title>
+  <title>Vatsal Pandya</title>
   <meta name="description" content="Vatsal Pandya. Mumbai, then Lincoln, now San Francisco.">
   <meta name="author" content="Vatsal Pandya">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Figtree:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <noscript>
-    <style>
-      #cover { display: none !important; }
-      #atlas[hidden] { display: block !important; }
-      .room-source[hidden] { display: block !important; }
-      .map { display: none; }
-    </style>
-  </noscript>
 </head>
-<body class="at-cover">
-  <a class="skip" href="#atlas">Skip to the map</a>
+<body>
+  <a class="skip" href="#main">Skip to the road</a>
 
-  <section id="cover" aria-label="The Long Road of Vatsal Pandya">
-    <button class="seal" id="seal" type="button" aria-label="Open the map">
-      <span class="address">vatsal</span>
-      <span class="packet" aria-hidden="true">
-        <span class="fold f1"></span>
-        <span class="fold f2"></span>
-        <span class="fold f3"></span>
-        <span class="fold f4"></span>
-      </span>
-      <span class="cue">open me</span>
-    </button>
-    <small class="credit">Vatsal Pandya</small>
-  </section>
-
-  <div id="atlas" hidden>
-    <header class="atlas-head">
-      <button class="fold-map" id="fold-map" type="button">Fold map</button>
-      <p class="place-kicker">VATSAL PANDYA</p>
-      <h1>The Long Road</h1>
-      <p class="atlas-sub">MUMBAI, THEN LINCOLN, NOW SAN FRANCISCO</p>
-      <nav class="atlas-nav" aria-label="Places">
-        <button type="button" data-room="about">About me</button>
-        <span class="spark" aria-hidden="true">✧</span>
-        <button type="button" data-room="road">The road</button>
-        <span class="spark" aria-hidden="true">✧</span>
-        <button type="button" data-room="life">Life</button>
-        <span class="spark" aria-hidden="true">✧</span>
-        <button type="button" data-room="writing">Writing</button>
-        <span class="spark" aria-hidden="true">✧</span>
-        <button type="button" data-room="hello">Say hi</button>
-      </nav>
-    </header>
-
-    <div class="map" id="map">
-      <svg class="land" viewBox="0 0 400 900" preserveAspectRatio="none" aria-hidden="true">
-        <rect width="400" height="900" fill="#b7c6e4"/>
-        <path d="M0 70c40-28 80 8 120-10s70 18 110-6 80 16 170-8v70c-50 16-90-8-140 6s-90 20-140 4S40 140 0 156z" fill="#c5d2b4" opacity=".55"/>
-        <path d="M0 250c60 24 110-10 170 8s90 28 140 6 60-16 90-4v80c-40 14-80-8-130 6s-100 18-150-2S40 330 0 348z" fill="#c9d0b0" opacity=".4"/>
-        <path d="M0 520c50-16 100 12 150-4s90-18 140 2 70 16 110 4v90c-46 16-90-8-140 6s-100 14-150-4S40 600 0 616z" fill="#c5d2b4" opacity=".42"/>
-        <path d="M0 830c70 18 120-12 180 4s100 20 220-8v74H0z" fill="#a9bddc"/>
-        <g fill="none" stroke="#a34532" stroke-width="1.4" stroke-dasharray="2 6" opacity=".8">
-          <path d="M200 40c20 40-30 70 0 120s40 70 0 120-30 80 10 120 20 80-10 130 20 80 0 140"/>
-          <path d="M40 180c80 20 140-16 200 8s90 24 140-6"/>
-          <path d="M30 360c90 18 150-12 220 6s90 10 140-8"/>
-          <path d="M36 560c80 16 140-10 210 8s80 12 140-6"/>
-          <path d="M50 790c70 14 130-8 190 6s80 8 130-4"/>
-        </g>
-        <g fill="#6d8a72" stroke="#2c4a5a" stroke-width="1">
-          <path d="M36 150l10-22 10 22h-6l7 12H39l7-12z"/>
-          <path d="M62 162l8-16 8 16h-5l5 9H57l5-9z"/>
-          <path d="M330 148l10-22 10 22h-6l7 12h-28l7-12z"/>
-          <path d="M48 430l10-22 10 22h-6l7 12H51l7-12z"/>
-          <path d="M338 450l10-22 10 22h-6l7 12h-28l7-12z"/>
-          <path d="M70 760l10-22 10 22h-6l7 12H73l7-12z"/>
-          <path d="M352 800l10-22 10 22h-6l7 12h-28l7-12z"/>
-        </g>
-        <circle cx="352" cy="42" r="10" fill="#f0d48a" stroke="#c9a15d"/>
-      </svg>
-
-      <button class="place" type="button" data-room="clock" style="left:50%;top:11%">
-        <svg viewBox="0 0 80 92" aria-hidden="true">
-          <rect x="28" y="28" width="24" height="52" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M22 28h36l-6-12H28z" fill="#d7b27a" stroke="#2c4a5a" stroke-width="1.6"/>
-          <circle cx="40" cy="46" r="8" fill="#fff" stroke="#2c4a5a" stroke-width="1.4"/>
-          <path d="M40 46v-5M40 46h4" stroke="#2c4a5a" stroke-width="1.2"/>
-          <rect x="35" y="62" width="10" height="18" fill="#6d8ea0" stroke="#2c4a5a"/>
-        </svg>
-        <span>The clock<br><small data-clock>time</small></span>
-      </button>
-
-      <button class="place" type="button" data-room="mumbai" style="left:24%;top:26%">
-        <svg viewBox="0 0 90 78" aria-hidden="true">
-          <rect x="10" y="28" width="22" height="40" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M10 28l11-12 11 12" fill="#c46a4a" stroke="#2c4a5a" stroke-width="1.6"/>
-          <rect x="36" y="16" width="20" height="52" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M36 16l10-12 10 12" fill="#c46a4a" stroke="#2c4a5a" stroke-width="1.6"/>
-          <rect x="60" y="34" width="20" height="34" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M60 34l10-10 10 10" fill="#c46a4a" stroke="#2c4a5a" stroke-width="1.6"/>
-          <rect x="16" y="40" width="6" height="7" fill="#efc27a"/>
-          <rect x="43" y="30" width="6" height="7" fill="#efc27a"/>
-          <rect x="67" y="44" width="6" height="7" fill="#efc27a"/>
-        </svg>
-        <span>Mumbai</span>
-      </button>
-
-      <button class="place" type="button" data-room="lincoln" style="left:76%;top:27%">
-        <svg viewBox="0 0 100 78" aria-hidden="true">
-          <rect x="16" y="30" width="68" height="38" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M8 30l42-20 42 20" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.6"/>
-          <rect x="44" y="46" width="12" height="22" fill="#6d8ea0" stroke="#2c4a5a"/>
-          <rect x="26" y="40" width="8" height="10" fill="#efc27a" stroke="#2c4a5a"/>
-          <rect x="66" y="40" width="8" height="10" fill="#efc27a" stroke="#2c4a5a"/>
-        </svg>
-        <span>Kiewit Hall</span>
-      </button>
-
-      <button class="place" type="button" data-room="road" style="left:50%;top:40%">
-        <svg viewBox="0 0 80 70" aria-hidden="true">
-          <rect x="16" y="28" width="48" height="30" rx="3" fill="#c46a4a" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M28 28v-8h24v8" fill="none" stroke="#2c4a5a" stroke-width="1.6"/>
-          <rect x="34" y="38" width="12" height="8" fill="#efc27a" stroke="#2c4a5a"/>
-        </svg>
-        <span>Two suitcases</span>
-      </button>
-
-      <button class="place" type="button" data-room="writing" style="left:25%;top:54%">
-        <svg viewBox="0 0 90 76" aria-hidden="true">
-          <rect x="16" y="28" width="58" height="38" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M10 28l35-18 35 18" fill="#6d8ea0" stroke="#2c4a5a" stroke-width="1.6"/>
-          <rect x="38" y="44" width="12" height="22" fill="#6d8ea0" stroke="#2c4a5a"/>
-          <rect x="24" y="38" width="8" height="8" fill="#efc27a"/>
-          <rect x="58" y="38" width="8" height="8" fill="#efc27a"/>
-        </svg>
-        <span>Writing table</span>
-      </button>
-
-      <button class="place" type="button" data-room="desk" style="left:75%;top:55%">
-        <svg viewBox="0 0 90 76" aria-hidden="true">
-          <rect x="18" y="34" width="54" height="8" fill="#d7b27a" stroke="#2c4a5a" stroke-width="1.5"/>
-          <path d="M24 42v22M66 42v22" stroke="#2c4a5a" stroke-width="1.6"/>
-          <rect x="30" y="16" width="30" height="18" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.5"/>
-          <rect x="34" y="20" width="22" height="10" fill="#9eb3d6"/>
-        </svg>
-        <span>The desk</span>
-      </button>
-
-      <button class="place" type="button" data-room="sf" style="left:50%;top:66%">
-        <svg viewBox="0 0 110 78" aria-hidden="true">
-          <path d="M18 58V22M92 58V22" stroke="#a34532" stroke-width="2.4"/>
-          <path d="M18 28c24 22 50 22 74 0" fill="none" stroke="#a34532" stroke-width="2"/>
-          <path d="M8 60h94" stroke="#a34532" stroke-width="2.2"/>
-          <path d="M30 36v24M42 42v18M55 46v14M68 42v18M80 36v24" stroke="#a34532" stroke-width="1"/>
-        </svg>
-        <span>San Francisco</span>
-      </button>
-
-      <button class="place" type="button" data-room="life" style="left:25%;top:84%">
-        <svg viewBox="0 0 90 74" aria-hidden="true">
-          <rect x="16" y="28" width="58" height="36" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M10 28l35-16 35 16" fill="#c46a4a" stroke="#2c4a5a" stroke-width="1.6"/>
-          <circle cx="45" cy="46" r="8" fill="#2c4a5a"/>
-          <circle cx="42" cy="44" r="1.4" fill="#fff7e4"/>
-          <circle cx="48" cy="44" r="1.4" fill="#fff7e4"/>
-          <path d="M40 34l-4-8 8 4M50 34l4-8-8 4" fill="#2c4a5a"/>
-        </svg>
-        <span>Baxate</span>
-      </button>
-
-      <button class="place" type="button" data-room="hello" style="left:75%;top:84%">
-        <svg viewBox="0 0 80 78" aria-hidden="true">
-          <rect x="22" y="24" width="36" height="28" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M22 24l18 14 18-14" fill="none" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M40 52v16" stroke="#2c4a5a" stroke-width="1.6"/>
-          <path d="M28 68h24" stroke="#2c4a5a" stroke-width="1.6"/>
-        </svg>
-        <span>Say hi</span>
-      </button>
-
-      <button class="egg" type="button" data-egg="paneer" style="left:68%;top:73%" aria-label="A small plate">
-        <svg viewBox="0 0 40 28" aria-hidden="true">
-          <ellipse cx="20" cy="18" rx="16" ry="6" fill="#fff7e4" stroke="#2c4a5a"/>
-          <rect x="12" y="10" width="16" height="8" rx="1" fill="#f4f0e4" stroke="#2c4a5a"/>
-        </svg>
-        <span>Paneer</span>
-      </button>
-      <button class="egg" type="button" data-room="small" style="left:32%;top:73%" aria-label="Small things">
-        <svg viewBox="0 0 36 36" aria-hidden="true">
-          <path d="M18 4l3.2 9.2H31l-7.6 5.6 2.9 9.2L18 22.8 9.7 28l2.9-9.2L5 13.2h9.8z" fill="#e7c27a" stroke="#2c4a5a" stroke-width="1.2"/>
-        </svg>
-        <span>Small things</span>
-      </button>
-    </div>
-    <p class="atlas-end">Still building. Still curious.</p>
-  </div>
-
-  <template id="room-about">
-    <p class="kicker">About me</p>
-    <h2>Hi. I'm Vatsal.</h2>
-    <img class="face" src="images/hero.jpg" alt="Vatsal Pandya on the coast">
-    <p>I grew up in Mumbai, went to college in Lincoln, and live in San Francisco now. I build software, and I started a company before I graduated.</p>
-    <p>This page is the longer version. The road here, the work, and the parts of life that are not a job title.</p>
-    <p>Currently building <a href="https://www.tasksmind.com">TasksMind</a>, and still learning how to be a better engineer, founder, and person.</p>
-    <p class="origin">This page was started on December 26, 2026 at 3:18 PM PT (<span data-ago="2026-12-26T23:18:26Z">today</span>). Last edited <span data-ago="2026-12-28T00:23:00Z">today</span>. <a href="changelog.html">Changelog</a>.</p>
-    <div class="route">
-      <figure>
-        <button class="photo-open" type="button" data-full="images/mumbai-night.jpg" data-cap="Mumbai at night, where I grew up.">
-          <img src="images/mumbai-night.jpg" alt="Mumbai skyline at night">
-        </button>
-        <figcaption>Mumbai</figcaption>
-      </figure>
-      <figure>
-        <button class="photo-open" type="button" data-full="images/lincoln-kiewit.jpg" data-cap="Kiewit Hall, University of Nebraska-Lincoln.">
-          <img src="images/lincoln-kiewit.jpg" alt="Kiewit Hall in Lincoln">
-        </button>
-        <figcaption>Lincoln</figcaption>
-      </figure>
-      <figure>
-        <button class="photo-open" type="button" data-full="images/sf-coast.jpg" data-cap="The coast, a short drive from the city.">
-          <img src="images/sf-coast.jpg" alt="Vatsal on the San Francisco coast">
-        </button>
-        <figcaption>San Francisco</figcaption>
-      </figure>
-    </div>
-  </template>
-
-  <template id="room-mumbai">
-    <p class="kicker">Home</p>
-    <h2>Mumbai</h2>
-    <p>I grew up in Mumbai, in a Gujarati family, and went to St. Xavier's. I could not read English properly until 5th grade.</p>
-    <p>In 8th grade I decided I wanted to go to college in the US. I played 5 LAN CS:GO tournaments there, and Mumbai is still home.</p>
-    <p>In October 2026 I surprised my parents in Mumbai. It was my first trip home in four years.</p>
-    <div class="gallery">
-      <figure><button class="photo-open" type="button" data-full="images/mumbai-roofs.jpg" data-cap="Mumbai, from above the rooftops."><img src="images/mumbai-roofs.jpg" alt="Mumbai rooftops"></button><figcaption>Rooftops</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/mumbai-home.jpg" data-cap="Home in Mumbai."><img src="images/mumbai-home.jpg" alt="Home in Mumbai"></button><figcaption>Home</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/mumbai-cake-mom.jpg" data-cap="Mom feeding me cake, at home in Mumbai."><img src="images/mumbai-cake-mom.jpg" alt="Mom feeding Vatsal cake"></button><figcaption>Cake at home</figcaption></figure>
-    </div>
-  </template>
-
-  <template id="room-lincoln">
-    <p class="kicker">College</p>
-    <h2>Kiewit Hall</h2>
-    <p>University of Nebraska-Lincoln, 2022 to 2026. Bachelor of Science in Data Science, with a minor in Computer Science. Global Laureate Scholarship.</p>
-    <p>Freshman year was rough. I failed classes and was put on academic probation. I turned it around, kept working while I studied, and joined VEXU Robotics.</p>
-    <p>Before that, St. Xavier's High School in Mumbai, and higher secondary at Nirmala Memorial Foundation College.</p>
-    <div class="gallery">
-      <figure><button class="photo-open" type="button" data-full="images/lincoln-diploma.jpg" data-cap="Graduation day, with the diploma."><img src="images/lincoln-diploma.jpg" alt="Vatsal with his diploma"></button><figcaption>The diploma</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/lincoln-grad-stage.jpg" data-cap="Walking at graduation."><img src="images/lincoln-grad-stage.jpg" alt="Vatsal walking at graduation"></button><figcaption>On the stage</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/lincoln-ameritas-office.jpg" data-cap="Outside Ameritas in Lincoln."><img src="images/lincoln-ameritas-office.jpg" alt="The Ameritas building"></button><figcaption>Ameritas</figcaption></figure>
-    </div>
-  </template>
-
-  <template id="room-road">
-    <p class="kicker">Choose a year</p>
-    <h2>The road</h2>
-    <p>Mumbai, then 2022 through 2026. <span class="edited" data-ago="2026-12-28T00:23:00Z">edited today</span></p>
-    <div class="years" role="tablist" aria-label="Years" id="years"></div>
-    <article class="story" id="journey-story" aria-live="polite"></article>
-    <div class="gallery" id="journey-gallery"></div>
-  </template>
-
-  <template id="room-desk">
-    <p class="kicker">The work</p>
-    <h2>The desk</h2>
-    <p>I started TasksMind in June 2025, while I was still a student. It began as an AI chief of staff that turned conversations into tasks, then moved toward agents that can investigate a production problem and open a pull request for a person to review.</p>
-    <p>Today it looks at customer-reported software bugs. It reads the report, the code, the logs, and recent changes, looks for the cause, and proposes a fix. A person still approves the change.</p>
-    <p>I build it with co-founders Kashish Syed and Thang Do. The company is backed by Forum Ventures and Right Side Capital Management, and it is part of NVIDIA Inception. <a href="https://www.tasksmind.com">tasksmind.com</a></p>
-    <ol class="milestones">
-      <li><span>June 2025</span><p>Started TasksMind as a student founder.</p></li>
-      <li><span>Winter 2025</span><p>Dedalus Labs Break In, a short founder residency in San Francisco.</p></li>
-      <li><span>April 2026</span><p>Forum Ventures, Founder in Residence.</p></li>
-      <li><span>May 2026</span><p>Moved to San Francisco to build full time.</p></li>
-      <li><span>June 2026</span><p>Focused the company on customer-reported bugs.</p></li>
-      <li><span>Summer 2026</span><p>16VC Summer Founder Fellowship.</p></li>
-    </ol>
-    <h3 class="subhead">Work</h3>
-    <ol class="roles">
-      <li><span>June 2025 to now</span><strong>TasksMind</strong><em>Founder and CEO</em></li>
-      <li><span>June 2026 to August 2026</span><strong>16VC</strong><em>Fellow, Summer Founder Fellowship</em></li>
-      <li><span>April 2026 to June 2026</span><strong>Forum Ventures</strong><em>Founder in Residence</em></li>
-      <li><span>February 2025 to May 2025</span><strong>Opendorse</strong><em>Full Stack Software Engineer</em></li>
-      <li><span>February 2024 to February 2025</span><strong>Ameritas</strong><em>Software Engineering and Automation</em></li>
-      <li><span>September 2022 to February 2024</span><strong>Chick-fil-A</strong><em>Cashier, my first job</em></li>
-    </ol>
-    <div class="gallery">
-      <figure><button class="photo-open" type="button" data-full="images/work-desk.jpg" data-cap="A late desk in San Francisco."><img src="images/work-desk.jpg" alt="Vatsal at his desk"></button><figcaption>At the desk</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/team.jpg" data-cap="The TasksMind team."><img src="images/team.jpg" alt="The TasksMind team"></button><figcaption>The team</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/work-shirt.jpg" data-cap="The company shirt."><img src="images/work-shirt.jpg" alt="Vatsal holding a TasksMind shirt"></button><figcaption>The shirt</figcaption></figure>
-    </div>
-  </template>
-
-  <template id="room-sf">
-    <p class="kicker">Now</p>
-    <h2>San Francisco</h2>
-    <p>In May 2026 I moved to San Francisco to build TasksMind full time. Sundays are for the city and the coast. I train, I walk, and I take pictures of ordinary days.</p>
-    <p>I like driving, especially the idea of a German car someday. A BMW M3 or M4 Competition is a someday goal.</p>
-    <div class="gallery">
-      <figure><button class="photo-open" type="button" data-full="images/sf-bridge.jpg" data-cap="The Golden Gate."><img src="images/sf-bridge.jpg" alt="The Golden Gate"></button><figcaption>The bridge</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/sf-pacifica.jpg" data-cap="Pacifica, on a Saturday drive."><img src="images/sf-pacifica.jpg" alt="Pacifica coastline"></button><figcaption>Pacifica</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/sf-walk.jpg" data-cap="A Sunday morning walk."><img src="images/sf-walk.jpg" alt="A Sunday walk"></button><figcaption>Sunday walk</figcaption></figure>
-    </div>
-  </template>
-
-  <template id="room-life">
-    <p class="kicker">Off the clock</p>
-    <h2>Life</h2>
-    <p>I eat as a Gujarati vegetarian. Paneer is still the favorite. Music is all over the place, from country to Drake to Fred again...</p>
-    <p>Baxate is my tuxedo cat, and the unofficial coworker. Messi, and Argentina, still matter more than they should.</p>
-    <div class="life-grid">
-      <figure><button class="photo-open" type="button" data-full="images/off-baxate.jpg" data-cap="Baxate, at home."><img src="images/off-baxate.jpg" alt="Vatsal with Baxate"></button><figcaption>Baxate</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/off-baxate-car.jpg" data-cap="Baxate, riding shotgun."><img src="images/off-baxate-car.jpg" alt="Baxate in the car"></button><figcaption>Riding shotgun</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/off-gym.jpg" data-cap="At the gym."><img src="images/off-gym.jpg" alt="Vatsal at the gym"></button><figcaption>The gym</figcaption></figure>
-      <figure><button class="photo-open" type="button" data-full="images/off-dinner.jpg" data-cap="Christmas dinner at Kailash Parbat in Santa Clara."><img src="images/off-dinner.jpg" alt="Christmas dinner"></button><figcaption>Christmas dinner</figcaption></figure>
-    </div>
-    <ul class="keeps">
-      <li><button type="button" data-keep="baxate"><strong>Baxate</strong><span>My cat.</span></button></li>
-      <li><button type="button" data-keep="paneer"><strong>Paneer</strong><span>Vegetarian. This is the favorite.</span></button></li>
-      <li><button type="button" data-keep="cs"><strong>CS:GO</strong><span>5 LAN tournaments in Mumbai.</span></button></li>
-      <li><button type="button" data-keep="messi"><strong>Messi</strong><span>And Argentina.</span></button></li>
-      <li><button type="button" data-keep="drive"><strong>Roads</strong><span>Driving, the gym, and travel.</span></button></li>
-      <li><button type="button" data-keep="home"><strong>Home</strong><span>October 2026. First trip back in four years.</span></button></li>
-    </ul>
-  </template>
-
-  <template id="room-writing">
-    <p class="kicker">Notes</p>
-    <h2>Writing</h2>
-    <p>I write about leaving home at 18, building before I felt ready, and the ordinary work of a first company. These are public notes, not a finished book.</p>
-    <ul class="notes">
-      <li><a href="https://www.linkedin.com/posts/vatsaljanakpandya_a-little-sunday-morning-reflection-moving-activity-7537942641309663232-tnP0">A Sunday morning reflection</a><span>Moving from India at 18, and building in San Francisco at 23.</span></li>
-      <li><a href="https://www.linkedin.com/posts/vatsaljanakpandya_today-i-graduated-4-years-ago-i-left-activity-7494446009083822080-sK6i">The day I graduated</a><span>Four years after leaving Mumbai, and what college actually was.</span></li>
-      <li><a href="https://www.linkedin.com/posts/vatsaljanakpandya_today-marks-3-years-since-i-moved-to-the-activity-7358508549678751745-fMat">Three years after landing</a><span>Two suitcases, Nebraska, and a plan that did not hold.</span></li>
-      <li><a href="https://news.unl.edu/article/pandya-launches-ai-venture-as-graduation-nears">Nebraska Today, May 2026</a><span>A university profile, written as graduation came close.</span></li>
-    </ul>
-    <blockquote><p>Build things. Talk to people. Ask questions. Make mistakes. Stay curious. Keep showing up.</p></blockquote>
-  </template>
-
-  <template id="room-hello">
-    <p class="kicker">Contact</p>
-    <h2>Say hi</h2>
-    <p>If you want to talk, write, or find a time. I am in San Francisco, and I am from Mumbai.</p>
-    <div class="links">
-      <a href="https://calendly.com/vatsalpandya-tasksmind/30min">Book a conversation</a>
-      <a href="mailto:vatsalpandya@tasksmind.com">Email</a>
-      <a href="https://x.com/Vatsalpandya333">X</a>
-      <a href="https://www.linkedin.com/in/vatsaljanakpandya/">LinkedIn</a>
-      <a href="https://github.com/VatsalPandya47">GitHub</a>
-    </div>
-    <nav class="index" aria-label="On this site">
-      <a href="changelog.html">Changelog</a>
-      <a href="sitemap.html">Map of the site</a>
+  <header class="bar">
+    <a class="mark" href="#start">Vatsal</a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#road">The road</a>
+      <a href="#life">Life</a>
+      <a href="#writing">Writing</a>
+      <a href="#hello">Say hi</a>
     </nav>
-    <p class="fine" id="fine-print">Vatsal Janak Pandya. Still building. Still curious.</p>
-  </template>
+    <button class="clock" id="clock" type="button" aria-label="Show another city time">
+      <span data-clock>time</span>
+    </button>
+  </header>
 
-  <template id="room-small">
-    <p class="kicker">The specific version</p>
-    <h2>Small things</h2>
-    <div class="notes-grid">
-      <div>
-        <h3 class="subhead">Early notes</h3>
-        <ul class="plain">
-          <li>I could not read English properly until 5th grade.</li>
-          <li>In 8th grade I decided I wanted college in the United States.</li>
-          <li>I left in August 2022, at 18, with two suitcases.</li>
-          <li>I was the first in my family to leave India for college.</li>
-        </ul>
+  <main id="main">
+    <section class="start" id="start" aria-labelledby="start-title">
+      <div class="start-copy">
+        <p class="kicker">Mumbai, then Lincoln, now San Francisco</p>
+        <h1 id="start-title">Vatsal Pandya</h1>
+        <p class="lede">Hi. I'm Vatsal. I grew up in Mumbai, went to college in Lincoln, and live in San Francisco now. I build software, and I started a company before I graduated.</p>
+        <p>This page is the longer version. The road here, the work, and the parts of life that are not a job title.</p>
+        <p>Currently building <a href="https://www.tasksmind.com">tasksmind</a>, and still learning how to be a better engineer, founder, and person.</p>
+        <p class="origin">This page was started on December 26, 2026 at 3:18 PM PT (<span data-ago="2026-12-26T23:18:26Z">today</span>). Last edited <span data-ago="2026-12-29T01:07:00Z">today</span>. <a href="changelog.html">Changelog</a>.</p>
       </div>
-      <div>
-        <h3 class="subhead">Kept close</h3>
-        <ul class="plain">
-          <li>Baxate, a tuxedo cat, and the unofficial coworker.</li>
-          <li>Paneer. I eat as a Gujarati vegetarian.</li>
-          <li>Sundays for the city, a walk, or the coast.</li>
-          <li>German cars. A BMW M3 or M4 Competition is a someday goal.</li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="subhead">Currently</h3>
-        <ul class="plain">
-          <li>Building TasksMind in San Francisco.</li>
-          <li>Working on customer-reported bugs, with a person still approving the fix.</li>
-          <li>Still figuring out the rest.</li>
-        </ul>
-        <p class="soon">Coming soon: longer writing on this page, and a public address once the domain is registered.</p>
-      </div>
-    </div>
-  </template>
+      <figure class="start-face">
+        <button class="photo-open" type="button" data-full="images/hero.jpg" data-cap="On the coast, a short drive from San Francisco.">
+          <img src="images/hero.jpg" alt="Vatsal Pandya on the coast" width="1400" height="1866">
+        </button>
+      </figure>
+    </section>
 
-  <template id="room-clock">
-    <p class="kicker">Three cities</p>
-    <h2>The clock</h2>
-    <p class="clock-read"><span data-clock>time</span></p>
-    <p>Click the clock on the map, or this note, to move between San Francisco, Mumbai, and Lincoln.</p>
-    <p><button class="year" id="clock" type="button">Show another city</button></p>
-  </template>
+    <section class="drive" id="road" aria-labelledby="road-title">
+      <div class="drive-head">
+        <div>
+          <p class="kicker">The road</p>
+          <h2 id="road-title">Drive between the three cities</h2>
+        </div>
+        <p class="drive-hint">Use the road, the arrow keys, or a city name.</p>
+      </div>
 
-  <dialog class="room" id="room">
-    <div class="room-card">
-      <button class="room-close" id="room-close" type="button" aria-label="Close">×</button>
-      <div id="room-body"></div>
-      <button class="room-back" id="room-back" type="button">Back to the map</button>
-    </div>
-  </dialog>
+      <div class="stage">
+        <button class="photo-open stage-open" id="stage-open" type="button" data-full="images/mumbai-night.jpg" data-cap="Mumbai at night, from the road.">
+          <img id="stage-img" src="images/mumbai-night.jpg" alt="Mumbai at night, from the road" width="1200" height="900">
+        </button>
+        <div class="stage-meta">
+          <p class="stage-city" id="stage-city">Mumbai</p>
+          <p class="stage-cap" id="stage-cap">Mumbai at night, from the road.</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="step" id="road-back" type="button">Back</button>
+        <div class="cities" role="tablist" aria-label="Cities">
+          <button class="stop" type="button" role="tab" data-city="mumbai" aria-selected="true">Mumbai</button>
+          <button class="stop" type="button" role="tab" data-city="lincoln" aria-selected="false">Lincoln</button>
+          <button class="stop" type="button" role="tab" data-city="sf" aria-selected="false">San Francisco</button>
+        </div>
+        <button class="step" id="road-ahead" type="button">Ahead</button>
+      </div>
+
+      <div class="road" id="road-strip" tabindex="0" role="slider" aria-label="Photographs along the road" aria-valuemin="1" aria-valuemax="18" aria-valuenow="1" aria-valuetext="Mumbai at night, from the road.">
+        <div class="road-track" id="road-track"></div>
+      </div>
+
+      <div class="years" id="years" role="tablist" aria-label="Years"></div>
+      <article class="year-story" id="year-story" aria-live="polite"></article>
+    </section>
+
+    <section class="city" id="mumbai" aria-labelledby="mumbai-title">
+      <figure class="city-hero">
+        <button class="photo-open" type="button" data-full="images/mumbai-roofs.jpg" data-cap="Mumbai, from above the rooftops.">
+          <img src="images/mumbai-roofs.jpg" alt="Mumbai rooftops" width="1400" height="1050">
+        </button>
+        <figcaption>Mumbai, from above the rooftops.</figcaption>
+      </figure>
+      <div class="city-copy">
+        <p class="kicker">Home</p>
+        <h2 id="mumbai-title">Mumbai</h2>
+        <p>I grew up in Mumbai, in a Gujarati family, and went to St. Xavier's. I could not read English properly until 5th grade.</p>
+        <p>In 8th grade I decided I wanted to go to college in the US. I played 5 LAN CS:GO tournaments there, and Mumbai is still home.</p>
+        <p>In October 2026 I surprised my parents in Mumbai. It was my first trip home in four years.</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <button class="photo-open" type="button" data-full="images/mumbai-home.jpg" data-cap="Home in Mumbai.">
+            <img src="images/mumbai-home.jpg" alt="Home in Mumbai" width="900" height="1600" loading="lazy">
+          </button>
+          <figcaption>Home</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/mumbai-cake-mom.jpg" data-cap="Mom feeding me cake, at home in Mumbai.">
+            <img src="images/mumbai-cake-mom.jpg" alt="Mom feeding Vatsal cake" width="1050" height="1866" loading="lazy">
+          </button>
+          <figcaption>Cake at home</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/mumbai-flight.jpg" data-cap="At SFO, flying home to surprise my parents.">
+            <img src="images/mumbai-flight.jpg" alt="At SFO, flying home" width="1399" height="1866" loading="lazy">
+          </button>
+          <figcaption>Flying home</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/mumbai-airport.jpg" data-cap="Landing back in Mumbai.">
+            <img src="images/mumbai-airport.jpg" alt="Landing back in Mumbai" width="1200" height="1600" loading="lazy">
+          </button>
+          <figcaption>Landing</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="city" id="lincoln" aria-labelledby="lincoln-title">
+      <figure class="city-hero city-hero-sign">
+        <button class="photo-open" type="button" data-full="images/cover-lincoln.jpg" data-cap="Kiewit Hall, University of Nebraska-Lincoln.">
+          <img src="images/cover-lincoln.jpg" alt="Kiewit Hall sign in Lincoln" width="1152" height="1440">
+        </button>
+        <figcaption>Kiewit Hall, University of Nebraska-Lincoln.</figcaption>
+      </figure>
+      <div class="city-copy">
+        <p class="kicker">College, 2022 to 2026</p>
+        <h2 id="lincoln-title">Lincoln</h2>
+        <p>University of Nebraska-Lincoln. Bachelor of Science in Data Science, with a minor in Computer Science. Global Laureate Scholarship.</p>
+        <p>In August 2022 I left India at 18, with two suitcases. I was the first in my family to leave India for college. I knew almost nobody.</p>
+        <p>Freshman year was rough. I failed classes and was put on academic probation. I turned it around, kept working while I studied, and joined VEXU Robotics.</p>
+        <p>Before that, St. Xavier's High School in Mumbai, and higher secondary at Nirmala Memorial Foundation College. Freshman year I also started my first job, at Chick-fil-A.</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <button class="photo-open" type="button" data-full="images/lincoln-suitcases.jpg" data-cap="Landing in America, with the bags.">
+            <img src="images/lincoln-suitcases.jpg" alt="Suitcases after landing" width="1399" height="1866" loading="lazy">
+          </button>
+          <figcaption>Two suitcases</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/lincoln-kiewit.jpg" data-cap="Outside Kiewit Hall.">
+            <img src="images/lincoln-kiewit.jpg" alt="Vatsal outside Kiewit Hall" width="1152" height="1536" loading="lazy">
+          </button>
+          <figcaption>Kiewit Hall</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/lincoln-chickfila.jpg" data-cap="A shift at Chick-fil-A in Lincoln.">
+            <img src="images/lincoln-chickfila.jpg" alt="A shift at Chick-fil-A" width="1280" height="960" loading="lazy">
+          </button>
+          <figcaption>First job</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/lincoln-ameritas.jpg" data-cap="First day at Ameritas.">
+            <img src="images/lincoln-ameritas.jpg" alt="First day at Ameritas" width="1399" height="1866" loading="lazy">
+          </button>
+          <figcaption>Ameritas</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/lincoln-late.jpg" data-cap="A late night of building.">
+            <img src="images/lincoln-late.jpg" alt="A late night of building" width="1399" height="1866" loading="lazy">
+          </button>
+          <figcaption>Late night</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/lincoln-diploma.jpg" data-cap="Graduation day, with the diploma.">
+            <img src="images/lincoln-diploma.jpg" alt="Vatsal with his diploma" width="1400" height="1866" loading="lazy">
+          </button>
+          <figcaption>The diploma</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="city" id="sf" aria-labelledby="sf-title">
+      <figure class="city-hero">
+        <button class="photo-open" type="button" data-full="images/sf-bridge.jpg" data-cap="The Golden Gate.">
+          <img src="images/sf-bridge.jpg" alt="The Golden Gate" width="1400" height="1866">
+        </button>
+        <figcaption>The Golden Gate.</figcaption>
+      </figure>
+      <div class="city-copy">
+        <p class="kicker">Now</p>
+        <h2 id="sf-title">San Francisco</h2>
+        <p>That winter in 2025 I spent a short residency in San Francisco with Dedalus Labs, and saw the city as a place I might actually live. In May 2026 I moved here to build tasksmind full time.</p>
+        <p>Sundays are for the city and the coast. I train, I walk, and I take pictures of ordinary days.</p>
+        <p>I like driving, especially the idea of a German car someday. A BMW M3 or M4 Competition is a someday goal.</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <button class="photo-open" type="button" data-full="images/sf-street.jpg" data-cap="A street in San Francisco.">
+            <img src="images/sf-street.jpg" alt="A San Francisco street with a cable car" width="1400" height="1866" loading="lazy">
+          </button>
+          <figcaption>The street</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/sf-walk.jpg" data-cap="A Sunday morning walk.">
+            <img src="images/sf-walk.jpg" alt="A Sunday walk" width="1400" height="1866" loading="lazy">
+          </button>
+          <figcaption>Sunday walk</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/sf-pacifica.jpg" data-cap="Pacifica, on a Saturday drive.">
+            <img src="images/sf-pacifica.jpg" alt="Pacifica coastline" width="1400" height="1050" loading="lazy">
+          </button>
+          <figcaption>Pacifica</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/sf-rain.jpg" data-cap="Driving in San Francisco rain, back from Mumbai.">
+            <img src="images/sf-rain.jpg" alt="Driving in San Francisco rain" width="1400" height="1866" loading="lazy">
+          </button>
+          <figcaption>Rain</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/sf-hill.jpg" data-cap="A hill in the city.">
+            <img src="images/sf-hill.jpg" alt="A San Francisco hill street" width="1400" height="1866" loading="lazy">
+          </button>
+          <figcaption>A hill</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/sf-coast.jpg" data-cap="The coast, a short drive from the city.">
+            <img src="images/sf-coast.jpg" alt="Vatsal on the San Francisco coast" width="1400" height="1050" loading="lazy">
+          </button>
+          <figcaption>The coast</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" id="work" aria-labelledby="work-title">
+      <div class="city-copy">
+        <p class="kicker">The work</p>
+        <h2 id="work-title">What I build</h2>
+        <p>I started tasksmind in June 2025, while I was still a student. It began as an AI chief of staff that turned conversations into tasks, then moved toward agents that can investigate a production problem and open a pull request for a person to review.</p>
+        <p>Today it looks at customer-reported software bugs. It reads the report, the code, the logs, and recent changes, looks for the cause, and proposes a fix. A person still approves the change.</p>
+        <p>I build it with co-founders Kashish Syed and Thang Do. The company is backed by Forum Ventures and Right Side Capital Management, and it is part of NVIDIA Inception. <a href="https://www.tasksmind.com">tasksmind.com</a></p>
+      </div>
+      <ol class="milestones">
+        <li><span>June 2025</span><p>Started tasksmind as a student founder.</p></li>
+        <li><span>Winter 2025</span><p>Dedalus Labs Break In, a short founder residency in San Francisco.</p></li>
+        <li><span>April 2026</span><p>Forum Ventures, Founder in Residence.</p></li>
+        <li><span>May 2026</span><p>Moved to San Francisco to build full time.</p></li>
+        <li><span>June 2026</span><p>Focused the company on customer-reported bugs.</p></li>
+        <li><span>Summer 2026</span><p>16VC Summer Founder Fellowship.</p></li>
+      </ol>
+      <h3 class="subhead">Work</h3>
+      <ol class="roles">
+        <li><span>June 2025 to now</span><strong>tasksmind</strong><em>Founder and CEO</em></li>
+        <li><span>June 2026 to August 2026</span><strong>16VC</strong><em>Fellow, Summer Founder Fellowship</em></li>
+        <li><span>April 2026 to June 2026</span><strong>Forum Ventures</strong><em>Founder in Residence</em></li>
+        <li><span>February 2025 to May 2025</span><strong>Opendorse</strong><em>Full Stack Software Engineer</em></li>
+        <li><span>February 2024 to February 2025</span><strong>Ameritas</strong><em>Software Engineering and Automation</em></li>
+        <li><span>September 2022 to February 2024</span><strong>Chick-fil-A</strong><em>Cashier, my first job</em></li>
+      </ol>
+      <div class="gallery">
+        <figure>
+          <button class="photo-open" type="button" data-full="images/work-desk.jpg" data-cap="A late desk.">
+            <img src="images/work-desk.jpg" alt="Vatsal at his desk" width="1400" height="1866" loading="lazy">
+          </button>
+          <figcaption>At the desk</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/team.jpg" data-cap="The tasksmind team.">
+            <img src="images/team.jpg" alt="The tasksmind team" width="1280" height="1707" loading="lazy">
+          </button>
+          <figcaption>The team</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/work-shirt.jpg" data-cap="The company shirt.">
+            <img src="images/work-shirt.jpg" alt="Vatsal holding a tasksmind shirt" width="900" height="1200" loading="lazy">
+          </button>
+          <figcaption>The shirt</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/lincoln-ameritas-office.jpg" data-cap="Outside Ameritas in Lincoln.">
+            <img src="images/lincoln-ameritas-office.jpg" alt="The Ameritas building" width="1399" height="1866" loading="lazy">
+          </button>
+          <figcaption>Ameritas</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" id="life" aria-labelledby="life-title">
+      <div class="city-copy">
+        <p class="kicker">Off the clock</p>
+        <h2 id="life-title">Life</h2>
+        <p>I eat as a Gujarati vegetarian. Paneer is still the favorite. Music is all over the place, from country to Drake to Fred again...</p>
+        <p>Baxate is my tuxedo cat, and the unofficial coworker. Messi, and Argentina, still matter more than they should.</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <button class="photo-open" type="button" data-full="images/off-baxate.jpg" data-cap="Baxate, at home.">
+            <img src="images/off-baxate.jpg" alt="Vatsal with Baxate" width="1399" height="1866" loading="lazy">
+          </button>
+          <figcaption>Baxate</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/off-baxate-car.jpg" data-cap="Baxate, riding shotgun.">
+            <img src="images/off-baxate-car.jpg" alt="Baxate in the car" width="1399" height="1866" loading="lazy">
+          </button>
+          <figcaption>Riding shotgun</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/off-gym.jpg" data-cap="At the gym.">
+            <img src="images/off-gym.jpg" alt="Vatsal at the gym" width="1399" height="1866" loading="lazy">
+          </button>
+          <figcaption>The gym</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/off-dinner.jpg" data-cap="Christmas dinner at Kailash Parbat in Santa Clara.">
+            <img src="images/off-dinner.jpg" alt="Christmas dinner" width="1400" height="1866" loading="lazy">
+          </button>
+          <figcaption>Christmas dinner</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/off-costco.jpg" data-cap="Sourdough at Costco.">
+            <img src="images/off-costco.jpg" alt="Vatsal holding sourdough at Costco" width="1152" height="1536" loading="lazy">
+          </button>
+          <figcaption>Sourdough</figcaption>
+        </figure>
+        <figure>
+          <button class="photo-open" type="button" data-full="images/off-tree.jpg" data-cap="Last Christmas, at a residency hacker house.">
+            <img src="images/off-tree.jpg" alt="A lit Christmas tree" width="1206" height="1568" loading="lazy">
+          </button>
+          <figcaption>Last Christmas</figcaption>
+        </figure>
+      </div>
+      <ul class="keeps">
+        <li><button type="button" data-keep="baxate"><strong>Baxate</strong><span>My cat.</span></button></li>
+        <li><button type="button" data-keep="paneer"><strong>Paneer</strong><span>Vegetarian. This is the favorite.</span></button></li>
+        <li><button type="button" data-keep="cs"><strong>CS:GO</strong><span>5 LAN tournaments in Mumbai.</span></button></li>
+        <li><button type="button" data-keep="messi"><strong>Messi</strong><span>And Argentina.</span></button></li>
+        <li><button type="button" data-keep="drive"><strong>Roads</strong><span>Driving, the gym, and travel.</span></button></li>
+        <li><button type="button" data-keep="home"><strong>Home</strong><span>October 2026. First trip back in four years.</span></button></li>
+      </ul>
+    </section>
+
+    <section class="band" id="writing" aria-labelledby="writing-title">
+      <div class="city-copy">
+        <p class="kicker">Notes</p>
+        <h2 id="writing-title">Writing</h2>
+        <p>I write about leaving home at 18, building before I felt ready, and the ordinary work of a first company. These are public notes, not a finished book.</p>
+      </div>
+      <ul class="notes">
+        <li><a href="https://www.linkedin.com/posts/vatsaljanakpandya_a-little-sunday-morning-reflection-moving-activity-7537942641309663232-tnP0">A Sunday morning reflection</a><span>Moving from India at 18, and building in San Francisco at 23.</span></li>
+        <li><a href="https://www.linkedin.com/posts/vatsaljanakpandya_today-i-graduated-4-years-ago-i-left-activity-7494446009083822080-sK6i">The day I graduated</a><span>Four years after leaving Mumbai, and what college actually was.</span></li>
+        <li><a href="https://www.linkedin.com/posts/vatsaljanakpandya_today-marks-3-years-since-i-moved-to-the-activity-7358508549678751745-fMat">Three years after landing</a><span>Two suitcases, Nebraska, and a plan that did not hold.</span></li>
+        <li><a href="https://news.unl.edu/article/pandya-launches-ai-venture-as-graduation-nears">Nebraska Today, May 2026</a><span>A university profile, written as graduation came close.</span></li>
+      </ul>
+      <blockquote><p>Build things. Talk to people. Ask questions. Make mistakes. Stay curious. Keep showing up.</p></blockquote>
+    </section>
+
+    <section class="band" id="small" aria-labelledby="small-title">
+      <div class="city-copy">
+        <p class="kicker">The specific version</p>
+        <h2 id="small-title">Small things</h2>
+      </div>
+      <div class="notes-grid">
+        <div>
+          <h3 class="subhead">Early notes</h3>
+          <ul class="plain">
+            <li>I could not read English properly until 5th grade.</li>
+            <li>In 8th grade I decided I wanted college in the United States.</li>
+            <li>I left in August 2022, at 18, with two suitcases.</li>
+            <li>I was the first in my family to leave India for college.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="subhead">Kept close</h3>
+          <ul class="plain">
+            <li>Baxate, a tuxedo cat, and the unofficial coworker.</li>
+            <li>Paneer. I eat as a Gujarati vegetarian.</li>
+            <li>Sundays for the city, a walk, or the coast.</li>
+            <li>German cars. A BMW M3 or M4 Competition is a someday goal.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="subhead">Currently</h3>
+          <ul class="plain">
+            <li>Building tasksmind in San Francisco.</li>
+            <li>Working on customer-reported bugs, with a person still approving the fix.</li>
+            <li>Still figuring out the rest.</li>
+          </ul>
+          <p class="soon">Coming soon: longer writing on this page, and a public address once the domain is registered.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band hello" id="hello" aria-labelledby="hello-title">
+      <div class="city-copy">
+        <p class="kicker">Contact</p>
+        <h2 id="hello-title">Say hi</h2>
+        <p>If you want to talk, write, or find a time. I am in San Francisco, and I am from Mumbai.</p>
+      </div>
+      <div class="links">
+        <a href="https://calendly.com/vatsalpandya-tasksmind/30min">Book a conversation</a>
+        <a href="mailto:vatsalpandya@tasksmind.com">Email</a>
+        <a href="https://x.com/Vatsalpandya333">X</a>
+        <a href="https://www.linkedin.com/in/vatsaljanakpandya/">LinkedIn</a>
+        <a href="https://github.com/VatsalPandya47">GitHub</a>
+      </div>
+      <nav class="index" aria-label="On this site">
+        <a href="changelog.html">Changelog</a>
+        <a href="sitemap.html">Map of the site</a>
+      </nav>
+      <p class="fine" id="fine-print">Vatsal Janak Pandya. Still building. Still curious.</p>
+    </section>
+  </main>
 
   <dialog class="lightbox" id="lightbox">
     <button class="lightbox-close" id="lightbox-close" type="button">Close</button>
@@ -413,6 +419,9 @@
     <p id="lightbox-cap"></p>
   </dialog>
   <div class="toast" id="toast" hidden role="status"></div>
+  <noscript>
+    <p class="noscript">The road still works without JavaScript. The cities and photographs are on this page.</p>
+  </noscript>
   <script src="js/app.js"></script>
 </body>
 </html>
