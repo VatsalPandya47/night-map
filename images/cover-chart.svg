@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="1200" height="880">
+  <defs>
+    <pattern id="grain" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r="0.55" fill="#5e738c" opacity=".16"/>
+      <circle cx="11" cy="10" r="0.45" fill="#ffffff" opacity=".22"/>
+    </pattern>
+    <pattern id="wave" width="42" height="14" patternUnits="userSpaceOnUse">
+      <path d="M1 8c7-5 13 5 20 0s13 5 20 0" fill="none" stroke="#e8f1f8" stroke-width="1.2" opacity=".72"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="880" fill="#c5d2e6"/>
+  <path d="M0 0h268c18 90-24 150 6 230s28 120-8 190 8 130-10 210 16 140 4 250H0z" fill="#97b0d0"/>
+  <rect x="0" y="0" width="280" height="880" fill="url(#wave)"/>
+  <path d="M930 0h270v880H900c28-80-8-150 10-230s36-120 8-200-18-130 10-210-20-140 2-240z" fill="#97b0d0"/>
+  <rect x="900" y="0" width="300" height="880" fill="url(#wave)"/>
+  <path d="M250 70c70-40 150 10 220-16 90-34 150 18 230-8 70-24 140 20 210 4 40 70-16 130 8 200 46 28 62 90 28 140 40 46 18 110-18 146 36 48 8 120-28 156 30 52 4 120-30 168H268c-28-90 12-160-8-230s-34-130-6-200 22-120-8-190 16-120 4-170z" fill="#d6d2b2"/>
+  <path d="M300 150c60 20 40 80 10 120" fill="none" stroke="#c3bea0" stroke-width="10" opacity=".45"/>
+  <path d="M640 180c40 30 20 80-8 110" fill="none" stroke="#c3bea0" stroke-width="12" opacity=".4"/>
+  <g fill="#6d8a72" stroke="#2c4a5a" stroke-width="1.25" stroke-linejoin="round">
+    <path d="M340 250l13-28 13 28h-7l9 14h-30l9-14z"/>
+    <path d="M376 266l10-22 10 22h-6l7 12h-22l7-12z"/>
+    <path d="M455 168l15-32 15 32h-8l11 16h-36l11-16z"/>
+    <path d="M500 186l11-24 11 24h-6l8 12h-26l8-12z"/>
+    <path d="M690 140l14-30 14 30h-8l10 15h-32l10-15z"/>
+    <path d="M748 620l15-32 15 32h-8l11 16h-36l11-16z"/>
+    <path d="M792 640l11-24 11 24h-6l8 12h-26l8-12z"/>
+    <path d="M980 600l15-32 15 32h-8l11 16h-36l11-16z"/>
+    <path d="M1024 622l11-24 11 24h-6l8 12h-26l8-12z"/>
+    <path d="M318 700l12-26 12 26h-7l8 13h-26l8-13z"/>
+  </g>
+  <g transform="translate(168 0)" fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.7" stroke-linejoin="round">
+    <rect x="78" y="548" width="34" height="96"/>
+    <path d="M78 548l17-15 17 15"/>
+    <rect x="118" y="516" width="30" height="128"/>
+    <path d="M118 516l15-17 15 17"/>
+    <rect x="154" y="574" width="44" height="70"/>
+    <path d="M154 574l22-17 22 17"/>
+    <rect x="96" y="488" width="22" height="58"/>
+    <path d="M96 488l11-13 11 13"/>
+  </g>
+  <path d="M238 652h150" stroke="#2c4a5a" stroke-width="1.4"/>
+  <g transform="translate(168 0)" fill="#efc27a" stroke="#2c4a5a" stroke-width="1">
+    <rect x="86" y="566" width="7" height="9"/><rect x="98" y="566" width="7" height="9"/>
+    <rect x="86" y="590" width="7" height="9"/><rect x="98" y="590" width="7" height="9"/>
+    <rect x="125" y="538" width="7" height="9"/><rect x="135" y="538" width="7" height="9"/>
+    <rect x="125" y="562" width="7" height="9"/><rect x="135" y="562" width="7" height="9"/>
+    <rect x="164" y="594" width="7" height="9"/><rect x="178" y="594" width="7" height="9"/>
+  </g>
+  <g fill="#f7f1e6" stroke="#2c4a5a" stroke-width="1.4" stroke-linejoin="round">
+    <path d="M46 318h28l-6 10H52z"/>
+    <path d="M60 318l10-16 2 16"/>
+    <path d="M156 372h24l-5 9h-16z"/>
+    <path d="M168 372l8-14 2 14"/>
+    <path d="M1008 392h26l-5 9h-18z"/>
+    <path d="M1020 392l8-14 2 14"/>
+  </g>
+  <g fill="#fff7e4" stroke="#2c4a5a" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="492" y="418" width="176" height="88"/>
+    <path d="M476 418l104-50 104 50"/>
+    <rect x="562" y="458" width="34" height="48"/>
+    <path d="M542 418v-16h76v16"/>
+  </g>
+  <g fill="#efc27a" stroke="#2c4a5a" stroke-width="1">
+    <rect x="510" y="440" width="12" height="16"/>
+    <rect x="534" y="440" width="12" height="16"/>
+    <rect x="614" y="440" width="12" height="16"/>
+    <rect x="638" y="440" width="12" height="16"/>
+  </g>
+  <text x="580" y="412" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#2c4a5a" letter-spacing="1.6">KIEWIT</text>
+  <g fill="none" stroke="#a34532" stroke-width="3.5" stroke-linecap="round">
+    <path d="M956 236v214"/>
+    <path d="M1064 236v214"/>
+    <path d="M956 256c36 64 72 64 108 0"/>
+    <path d="M922 454h176"/>
+  </g>
+  <g fill="none" stroke="#a34532" stroke-width="1.15">
+    <path d="M972 280v174M990 304v150M1010 318v136M1030 318v136M1048 304v150"/>
+  </g>
+  <g>
+    <circle cx="128" cy="132" r="50" fill="#f8f2e6" stroke="#2c4a5a" stroke-width="1.6"/>
+    <circle cx="128" cy="132" r="37" fill="none" stroke="#2c4a5a" stroke-width="1"/>
+    <path d="M128 88v88M84 132h88" stroke="#2c4a5a" stroke-width="1"/>
+    <path d="M128 96l9 36-9 8-9-8z" fill="#a34532"/>
+    <path d="M128 168l-8-32 8-7 8 7z" fill="#345767"/>
+    <text x="128" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#2c4a5a">N</text>
+  </g>
+  <path d="M150 700c48-62 96-30 140-92s78-40 128-18 86 70 140 40 84-84 140-60 78 78 132 52 70-24 128-6" fill="none" stroke="#a34532" stroke-width="2.4" stroke-dasharray="1.6 8" stroke-linecap="round"/>
+  <rect x="808" y="612" width="15" height="15" transform="rotate(45 815 619)" fill="#a34532"/>
+  <text x="168" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" fill="#233f4c">Mumbai</text>
+  <text x="580" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" fill="#233f4c">Lincoln</text>
+  <text x="1048" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#233f4c">San Francisco</text>
+  <rect width="1200" height="880" fill="url(#grain)"/>
+  <rect x="16" y="16" width="1168" height="848" fill="none" stroke="#eef3f8" stroke-width="7"/>
+  <rect x="26" y="26" width="1148" height="828" fill="none" stroke="#7d93ad" stroke-width="1.3" stroke-dasharray="1 6"/>
+</svg>

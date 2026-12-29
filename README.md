@@ -1,6 +1,8 @@
 # Vatsal Pandya
 
-Personal site for Vatsal Pandya.
+Personal site for Vatsal Pandya. A folded map of Mumbai, Lincoln, and San Francisco, then the longer notes behind each place.
+
+Pages: `index.html`, `changelog.html`, `sitemap.html`, and `404.html`.
 
 ## Run locally
 
