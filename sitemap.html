@@ -5,45 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Map of the site, Vatsal Pandya</title>
   <meta name="description" content="Every page on Vatsal Pandya's personal site.">
+  <meta name="theme-color" content="#f6ead6">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Figtree:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..600,50&family=Hanken+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body class="sub" data-city="sf">
   <a class="skip" href="#main">Skip to content</a>
   <header class="bar">
-    <a class="mark" href="index.html">Vatsal</a>
-    <nav class="nav" aria-label="On this site">
+    <a class="mark" href="index.html" aria-label="Vatsal Pandya, home"><svg class="mark-glyph" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="9" fill="currentColor"/><path d="M7 20c3-1 4-3 7-6s4-5 7-6" fill="none" stroke="var(--paper)" stroke-width="2.2" stroke-linecap="round"/><circle cx="7" cy="20" r="2.6" fill="#f2a33a"/><circle cx="14" cy="14" r="2.6" fill="#ef6a5b"/><circle cx="21" cy="8" r="2.6" fill="#5cc3c0"/></svg><span>vatsal</span></a>
+    <nav class="nav" aria-label="Site">
       <a href="index.html">The road</a>
       <a href="changelog.html">Changelog</a>
     </nav>
+    
+    <button class="clock" id="clock" type="button" title="Show the time in another city"><span class="clock-dot" aria-hidden="true"></span><span data-clock-city>San Francisco</span> <span data-clock>PT</span></button>
   </header>
-  <div class="sheet-wrap">
-    <main class="sheet" id="main">
-      <p class="kicker">Map of the site</p>
-      <h1 id="map-title">Every page</h1>
-      <p class="lede">The public pages, and the stops on the home road worth opening.</p>
-      <ul class="map-list">
-        <li><a href="index.html">Home</a><span>index.html</span><p>The road through Mumbai, Lincoln, and San Francisco.</p></li>
-        <li><a href="index.html#start">About me</a><span>#start</span><p>The introduction, and a photograph from the coast.</p></li>
-        <li><a href="index.html#road">The road</a><span>#road</span><p>Drive between the three cities, and choose a year.</p></li>
-        <li><a href="index.html#mumbai">Mumbai</a><span>#mumbai</span><p>Home, the rooftops, and the trip back.</p></li>
-        <li><a href="index.html#lincoln">Lincoln</a><span>#lincoln</span><p>College, the first jobs, and graduation.</p></li>
-        <li><a href="index.html#sf">San Francisco</a><span>#sf</span><p>The city, the coast, and ordinary days.</p></li>
-        <li><a href="index.html#work">The work</a><span>#work</span><p>tasksmind, earlier work, and school.</p></li>
-        <li><a href="index.html#life">Life</a><span>#life</span><p>Baxate, the gym, drives, and the keepsakes.</p></li>
-        <li><a href="index.html#small">Small things</a><span>#small</span><p>Early notes, places, and what is current.</p></li>
-        <li><a href="index.html#writing">Writing</a><span>#writing</span><p>Public notes and the Nebraska profile.</p></li>
-        <li><a href="index.html#hello">Say hi</a><span>#hello</span><p>A time to talk, and the other ways in.</p></li>
-        <li><a href="changelog.html">Changelog</a><span>changelog.html</span><p>What changed, and what is still open.</p></li>
-        <li><a href="sitemap.html">Map of the site</a><span>sitemap.html</span><p>This page.</p></li>
-      </ul>
-      <p class="fine" id="fine-print">Vatsal Janak Pandya. Still building. Still curious.</p>
-    </main>
-  </div>
-  <div class="toast" id="toast" hidden role="status"></div>
+
+  <main class="sheet" id="main">
+    <p class="eyebrow"><span class="swatch"></span>Map of the site</p>
+    <h1>Every stop</h1>
+    <p class="lede">The public pages, and the stops on the road worth opening.</p>
+    <h2>On the road</h2>
+    <ul class="map-list">
+      <li data-city="mumbai"><a href="index.html#mumbai"><strong>Mumbai</strong><span>Home, and where it started.</span><code>index.html#mumbai</code></a></li>
+      <li data-city="lincoln"><a href="index.html#2022"><strong>Lincoln, 2022</strong><span>Leaving India with two suitcases.</span><code>index.html#2022</code></a></li>
+      <li data-city="lincoln"><a href="index.html#2023"><strong>Lincoln, 2023</strong><span>Learning by building.</span><code>index.html#2023</code></a></li>
+      <li data-city="lincoln"><a href="index.html#2024"><strong>Lincoln, 2024</strong><span>Entering the industry.</span><code>index.html#2024</code></a></li>
+      <li data-city="lincoln"><a href="index.html#2025"><strong>Lincoln, 2025</strong><span>Becoming a founder.</span><code>index.html#2025</code></a></li>
+      <li data-city="sf"><a href="index.html#2026"><strong>San Francisco, 2026</strong><span>The move, and graduation.</span><code>index.html#2026</code></a></li>
+    </ul>
+    <h2>Further down</h2>
+    <ul class="map-list">
+      <li><a href="index.html#places"><strong>Places</strong><span>More pictures from the three cities.</span><code>index.html#places</code></a></li>
+      <li><a href="index.html#work"><strong>The work</strong><span>tasksmind and earlier work.</span><code>index.html#work</code></a></li>
+      <li><a href="index.html#life"><strong>Life</strong><span>Baxate, paneer, and ordinary days.</span><code>index.html#life</code></a></li>
+      <li><a href="index.html#small"><strong>Small things</strong><span>A few things that answer back.</span><code>index.html#small</code></a></li>
+      <li><a href="index.html#writing"><strong>Writing</strong><span>Public notes and the Nebraska profile.</span><code>index.html#writing</code></a></li>
+      <li><a href="index.html#hello"><strong>Say hi</strong><span>A time to talk, and the other ways in.</span><code>index.html#hello</code></a></li>
+    </ul>
+    <h2>Pages</h2>
+    <ul class="map-list">
+      <li><a href="index.html"><strong>Home</strong><span>The road through Mumbai, Lincoln, and San Francisco.</span><code>index.html</code></a></li>
+      <li><a href="changelog.html"><strong>Changelog</strong><span>What changed, and what is still open.</span><code>changelog.html</code></a></li>
+      <li><a href="sitemap.html"><strong>Map of the site</strong><span>This page.</span><code>sitemap.html</code></a></li>
+    </ul>
+    <p class="sheet-foot"><button class="fine" id="fine-print" type="button">Vatsal Janak Pandya. Still building. Still curious.</button></p>
+  </main>
+  <div class="fx" id="fx" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status"></div>
   <script src="js/app.js"></script>
 </body>
 </html>
