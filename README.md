@@ -1,6 +1,6 @@
 # Vatsal Pandya
 
-Personal site for Vatsal Pandya. A folded map of Mumbai, Lincoln, and San Francisco, then the longer notes behind each place.
+Personal site for Vatsal Pandya. A road through Mumbai, Lincoln, and San Francisco, built from his photographs.
 
 Pages: `index.html`, `changelog.html`, `sitemap.html`, and `404.html`.
 

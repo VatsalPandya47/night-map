@@ -5,60 +5,52 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Changelog, Vatsal Pandya</title>
   <meta name="description" content="What changed on Vatsal Pandya's personal site, and what is still open.">
+  <meta name="theme-color" content="#f6ead6">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..600,50&family=Hanken+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body class="sub" data-city="lincoln">
   <a class="skip" href="#main">Skip to content</a>
-  <div class="sheet-wrap">
-    <main class="sheet" id="main">
-      <div class="sheet-top">
-        <a href="index.html">Back to the map</a>
-        <a href="sitemap.html">Map of the site</a>
-      </div>
-      <p class="place-kicker">CHANGELOG AND BACKLOG</p>
-      <h1 id="log-title">What changed</h1>
-      <p class="origin">Repo started December 26, 2026 at 3:18 PM PT. Last edited <span data-ago="2026-12-28T00:23:00Z">today</span>. The changes so far, newest first.</p>
-      <ol class="log">
-        <li>
-          <time datetime="2026-12-28T00:23:00Z">December 27, 2026, 4:23 PM PT</time>
-          <p>Opened the site as a folded map. The cover is the road from Mumbai to Lincoln to San Francisco. Inside, each place opens its own note.</p>
-        </li>
-        <li>
-          <time datetime="2026-12-27T00:23:34Z">December 26, 2026, 4:23 PM PT</time>
-          <p>Corrected the changelog timestamps so they match the latest edit.</p>
-        </li>
-        <li>
-          <time datetime="2026-12-27T00:23:34Z">December 26, 2026, 4:23 PM PT</time>
-          <p>Added the changelog, the map of the site, a missing-page note, section timestamps, and a few details that only show up if you look.</p>
-        </li>
-        <li>
-          <time datetime="2026-12-27T00:07:19Z">December 26, 2026, 4:07 PM PT</time>
-          <p>Told the longer story. Added the year-by-year road, the building notes, life outside work, public writing, and more photographs. Left the birth date off the footer.</p>
-        </li>
-        <li>
-          <time datetime="2026-12-26T23:41:51Z">December 26, 2026, 3:41 PM PT</time>
-          <p>Redesigned the page as a quieter personal site, with Mumbai, Lincoln, and San Francisco on the cover, and a botanical wallpaper behind the reading column.</p>
-        </li>
-        <li>
-          <time datetime="2026-12-26T23:18:26Z">December 26, 2026, 3:18 PM PT</time>
-          <p>Started the site. Added the first page, the photographs, and the local preview.</p>
-        </li>
-      </ol>
-      <h2 id="backlog-title">Backlog</h2>
+  <header class="bar">
+    <a class="mark" href="index.html" aria-label="Vatsal Pandya, home"><svg class="mark-glyph" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="9" fill="currentColor"/><path d="M7 20c3-1 4-3 7-6s4-5 7-6" fill="none" stroke="var(--paper)" stroke-width="2.2" stroke-linecap="round"/><circle cx="7" cy="20" r="2.6" fill="#f2a33a"/><circle cx="14" cy="14" r="2.6" fill="#ef6a5b"/><circle cx="21" cy="8" r="2.6" fill="#5cc3c0"/></svg><span>vatsal</span></a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html">The road</a>
+      <a href="sitemap.html">Site map</a>
+    </nav>
+    
+    <button class="clock" id="clock" type="button" title="Show the time in another city"><span class="clock-dot" aria-hidden="true"></span><span data-clock-city>San Francisco</span> <span data-clock>PT</span></button>
+  </header>
+
+  <main class="sheet" id="main">
+    <p class="eyebrow"><span class="swatch"></span>Changelog and backlog</p>
+    <h1>What changed</h1>
+    <p class="lede">Repo started December 26, 2026 at 3:18 PM PT. Last edited <span data-ago="2026-12-29T10:45:00Z">recently</span>. The changes so far, newest first.</p>
+    <ol class="log">
+      <li><p class="when"><time datetime="2026-12-29T10:45:00Z">December 29, 2026, 2:45 AM PT</time><span data-ago="2026-12-29T10:45:00Z"></span></p><p>Redrew the road. One route now carries the three cities and the years, with a small car you can move along it. Each city has its own color, the photographs are framed with more care, and a few small things answer back.</p></li>
+      <li><p class="when"><time datetime="2026-12-29T01:07:00Z">December 28, 2026, 5:07 PM PT</time><span data-ago="2026-12-29T01:07:00Z"></span></p><p>Rebuilt the site as a road through Mumbai, Lincoln, and San Francisco. The photographs are the landscape, and moving along the road changes the city.</p></li>
+      <li><p class="when"><time datetime="2026-12-28T00:23:00Z">December 27, 2026, 4:23 PM PT</time><span data-ago="2026-12-28T00:23:00Z"></span></p><p>Opened the site as a folded map. The cover was the road from Mumbai to Lincoln to San Francisco. Inside, each place opened its own note.</p></li>
+      <li><p class="when"><time datetime="2026-12-27T00:23:34Z">December 26, 2026, 4:23 PM PT</time><span data-ago="2026-12-27T00:23:34Z"></span></p><p>Corrected the changelog timestamps so they match the latest edit.</p></li>
+      <li><p class="when"><time datetime="2026-12-27T00:23:34Z">December 26, 2026, 4:23 PM PT</time><span data-ago="2026-12-27T00:23:34Z"></span></p><p>Added the changelog, the map of the site, a missing-page note, section timestamps, and a few details that only show up if you look.</p></li>
+      <li><p class="when"><time datetime="2026-12-27T00:07:19Z">December 26, 2026, 4:07 PM PT</time><span data-ago="2026-12-27T00:07:19Z"></span></p><p>Told the longer story. Added the year-by-year road, the building notes, life outside work, public writing, and more photographs. Left the birth date off the footer.</p></li>
+      <li><p class="when"><time datetime="2026-12-26T23:41:51Z">December 26, 2026, 3:41 PM PT</time><span data-ago="2026-12-26T23:41:51Z"></span></p><p>Redesigned the page as a quieter personal site, with Mumbai, Lincoln, and San Francisco on the cover, and a botanical wallpaper behind the reading column.</p></li>
+      <li><p class="when"><time datetime="2026-12-26T23:18:26Z">December 26, 2026, 3:18 PM PT</time><span data-ago="2026-12-26T23:18:26Z"></span></p><p>Started the site. Added the first page, the photographs, and the local preview.</p></li>
+    </ol>
+    <div class="backlog">
+      <h2>Backlog</h2>
       <ul class="plain">
         <li>Register vatsalj.com and point this site at it.</li>
         <li>Write the longer notes here, not only as posts elsewhere.</li>
         <li>Add a photography page for the road, the cities, and ordinary days.</li>
         <li>Keep every sentence free of em dashes and en dashes.</li>
       </ul>
-      <p class="fine" id="fine-print">Vatsal Janak Pandya. Still building. Still curious.</p>
-    </main>
-  </div>
-  <div class="toast" id="toast" hidden role="status"></div>
+    </div>
+    <p class="sheet-foot"><button class="fine" id="fine-print" type="button">Vatsal Janak Pandya. Still building. Still curious.</button></p>
+  </main>
+  <div class="fx" id="fx" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status"></div>
   <script src="js/app.js"></script>
 </body>
 </html>
